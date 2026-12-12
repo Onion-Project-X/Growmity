@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{E76BBE4C-0C30-4DAF-8E92-7A2DEF179A35}</ProjectGuid>
+    <ProjectGuid>{48136115-7C9C-7C12-864E-DFC714125DE3}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>Growmity</RootNamespace>
     <AssemblyName>Growmity</AssemblyName>
