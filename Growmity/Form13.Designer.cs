@@ -90,9 +90,9 @@ namespace Growmity
             // 
             // backButton
             // 
-            this.backButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.backButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.backButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.backButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.backButton.Location = new System.Drawing.Point(970, 27);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(120, 49);
@@ -103,9 +103,9 @@ namespace Growmity
             // 
             // logOutButton
             // 
-            this.logOutButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.logOutButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.logOutButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.logOutButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.logOutButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.logOutButton.Location = new System.Drawing.Point(1110, 27);
             this.logOutButton.Name = "logOutButton";
             this.logOutButton.Size = new System.Drawing.Size(120, 49);
@@ -200,9 +200,9 @@ namespace Growmity
             // 
             // editCommunityButton
             // 
-            this.editCommunityButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.editCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.editCommunityButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.editCommunityButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.editCommunityButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.editCommunityButton.Location = new System.Drawing.Point(15, 492);
             this.editCommunityButton.Name = "editCommunityButton";
             this.editCommunityButton.Size = new System.Drawing.Size(190, 42);
@@ -213,10 +213,10 @@ namespace Growmity
             // 
             // deleteCommunityButton
             // 
-            this.deleteCommunityButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.deleteCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.deleteCommunityButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.deleteCommunityButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
-            this.deleteCommunityButton.Location = new System.Drawing.Point(233, 504);
+            this.deleteCommunityButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
+            this.deleteCommunityButton.Location = new System.Drawing.Point(227, 492);
             this.deleteCommunityButton.Name = "deleteCommunityButton";
             this.deleteCommunityButton.Size = new System.Drawing.Size(190, 42);
             this.deleteCommunityButton.TabIndex = 2;
@@ -297,9 +297,9 @@ namespace Growmity
             // 
             // reviewApplicationButton
             // 
-            this.reviewApplicationButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.reviewApplicationButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.reviewApplicationButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.reviewApplicationButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.reviewApplicationButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.reviewApplicationButton.Location = new System.Drawing.Point(20, 478);
             this.reviewApplicationButton.Name = "reviewApplicationButton";
             this.reviewApplicationButton.Size = new System.Drawing.Size(190, 42);
@@ -309,9 +309,9 @@ namespace Growmity
             // 
             // approveApplicationButton
             // 
-            this.approveApplicationButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.approveApplicationButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.approveApplicationButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.approveApplicationButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.approveApplicationButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.approveApplicationButton.Location = new System.Drawing.Point(226, 478);
             this.approveApplicationButton.Name = "approveApplicationButton";
             this.approveApplicationButton.Size = new System.Drawing.Size(190, 42);
@@ -321,9 +321,9 @@ namespace Growmity
             // 
             // rejectApplicationButton
             // 
-            this.rejectApplicationButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.rejectApplicationButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.rejectApplicationButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.rejectApplicationButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.rejectApplicationButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.rejectApplicationButton.Location = new System.Drawing.Point(432, 478);
             this.rejectApplicationButton.Name = "rejectApplicationButton";
             this.rejectApplicationButton.Size = new System.Drawing.Size(190, 42);
@@ -395,9 +395,9 @@ namespace Growmity
             // 
             // manageMemberButton
             // 
-            this.manageMemberButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.manageMemberButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.manageMemberButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.manageMemberButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.manageMemberButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.manageMemberButton.Location = new System.Drawing.Point(20, 478);
             this.manageMemberButton.Name = "manageMemberButton";
             this.manageMemberButton.Size = new System.Drawing.Size(190, 42);
@@ -477,9 +477,9 @@ namespace Growmity
             // 
             // reviewInvestmentButton
             // 
-            this.reviewInvestmentButton.BackColor = System.Drawing.Color.FromArgb(179, 158, 181);
+            this.reviewInvestmentButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
             this.reviewInvestmentButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.reviewInvestmentButton.ForeColor = System.Drawing.Color.FromArgb(54, 43, 62);
+            this.reviewInvestmentButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.reviewInvestmentButton.Location = new System.Drawing.Point(20, 478);
             this.reviewInvestmentButton.Name = "reviewInvestmentButton";
             this.reviewInvestmentButton.Size = new System.Drawing.Size(190, 42);
