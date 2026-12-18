@@ -60,7 +60,7 @@ namespace Growmity
                 MessageBox.Show("Error creating account: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
-        private void fullNameTextBox_TextChanged(object sender, EventArgs e) { }
+        //private void fullNameTextBox_TextChanged(object sender, EventArgs e) { }
     }
     
 }
