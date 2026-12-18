@@ -43,6 +43,7 @@ namespace Growmity
             this.titleLabel.Size = new System.Drawing.Size(767, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Review member request";
+            this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
             // 
             // descriptionLabel
             // 

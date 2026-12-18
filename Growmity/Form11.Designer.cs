@@ -102,6 +102,7 @@ namespace Growmity
             this.reviewNotesTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.reviewNotesTextBox.Size = new System.Drawing.Size(990, 220);
             this.reviewNotesTextBox.TabIndex = 7;
+            this.reviewNotesTextBox.TextChanged += new System.EventHandler(this.reviewNotesTextBox_TextChanged);
             // 
             // confirmApprovalButton
             // 

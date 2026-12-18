@@ -39,6 +39,7 @@ namespace Growmity
             this.titleLabel.Size = new System.Drawing.Size(706, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Invest in a community";
+            this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
             // 
             // descriptionLabel
             // 

@@ -32,16 +32,17 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(80, 35);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(293, 45);
+            this.titleLabel.Size = new System.Drawing.Size(681, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Communities I joined";
+            this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
             // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
-            this.descriptionLabel.Location = new System.Drawing.Point(86, 91);
+            this.descriptionLabel.Location = new System.Drawing.Point(88, 121);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(247, 19);
+            this.descriptionLabel.Size = new System.Drawing.Size(505, 37);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Your membership details. Data is UI-only.";
             // 
@@ -57,11 +58,12 @@ namespace Growmity
             this.roleColumn,
             this.joinedDateColumn,
             this.statusColumn});
-            this.membershipsGrid.Location = new System.Drawing.Point(86, 145);
+            this.membershipsGrid.Location = new System.Drawing.Point(86, 182);
             this.membershipsGrid.MultiSelect = false;
             this.membershipsGrid.Name = "membershipsGrid";
             this.membershipsGrid.ReadOnly = true;
             this.membershipsGrid.RowHeadersVisible = false;
+            this.membershipsGrid.RowHeadersWidth = 82;
             this.membershipsGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.membershipsGrid.Size = new System.Drawing.Size(1108, 470);
             this.membershipsGrid.TabIndex = 2;
@@ -69,24 +71,28 @@ namespace Growmity
             // communityColumn
             // 
             this.communityColumn.HeaderText = "Community";
+            this.communityColumn.MinimumWidth = 10;
             this.communityColumn.Name = "communityColumn";
             this.communityColumn.ReadOnly = true;
             // 
             // roleColumn
             // 
             this.roleColumn.HeaderText = "My role";
+            this.roleColumn.MinimumWidth = 10;
             this.roleColumn.Name = "roleColumn";
             this.roleColumn.ReadOnly = true;
             // 
             // joinedDateColumn
             // 
             this.joinedDateColumn.HeaderText = "Joined date";
+            this.joinedDateColumn.MinimumWidth = 10;
             this.joinedDateColumn.Name = "joinedDateColumn";
             this.joinedDateColumn.ReadOnly = true;
             // 
             // statusColumn
             // 
             this.statusColumn.HeaderText = "Status";
+            this.statusColumn.MinimumWidth = 10;
             this.statusColumn.Name = "statusColumn";
             this.statusColumn.ReadOnly = true;
             // 
@@ -102,9 +108,9 @@ namespace Growmity
             // 
             // Form15
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(216, 191, 216);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.membershipsGrid);
@@ -117,6 +123,7 @@ namespace Growmity
             ((System.ComponentModel.ISupportInitialize)(this.membershipsGrid)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         private System.Windows.Forms.Label titleLabel;

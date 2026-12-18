@@ -32,18 +32,19 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(80, 35);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(369, 45);
+            this.titleLabel.Size = new System.Drawing.Size(733, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Communities I manage";
             // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
-            this.descriptionLabel.Location = new System.Drawing.Point(86, 91);
+            this.descriptionLabel.Location = new System.Drawing.Point(88, 121);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(286, 19);
+            this.descriptionLabel.Size = new System.Drawing.Size(550, 37);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Managed community details. Data is UI-only.";
+            this.descriptionLabel.Click += new System.EventHandler(this.descriptionLabel_Click);
             // 
             // communitiesGrid
             // 
@@ -57,11 +58,12 @@ namespace Growmity
             this.membersColumn,
             this.investmentColumn,
             this.profitColumn});
-            this.communitiesGrid.Location = new System.Drawing.Point(86, 145);
+            this.communitiesGrid.Location = new System.Drawing.Point(86, 194);
             this.communitiesGrid.MultiSelect = false;
             this.communitiesGrid.Name = "communitiesGrid";
             this.communitiesGrid.ReadOnly = true;
             this.communitiesGrid.RowHeadersVisible = false;
+            this.communitiesGrid.RowHeadersWidth = 82;
             this.communitiesGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.communitiesGrid.Size = new System.Drawing.Size(1108, 470);
             this.communitiesGrid.TabIndex = 2;
@@ -69,24 +71,28 @@ namespace Growmity
             // communityColumn
             // 
             this.communityColumn.HeaderText = "Community";
+            this.communityColumn.MinimumWidth = 10;
             this.communityColumn.Name = "communityColumn";
             this.communityColumn.ReadOnly = true;
             // 
             // membersColumn
             // 
             this.membersColumn.HeaderText = "Members";
+            this.membersColumn.MinimumWidth = 10;
             this.membersColumn.Name = "membersColumn";
             this.membersColumn.ReadOnly = true;
             // 
             // investmentColumn
             // 
             this.investmentColumn.HeaderText = "Total investment";
+            this.investmentColumn.MinimumWidth = 10;
             this.investmentColumn.Name = "investmentColumn";
             this.investmentColumn.ReadOnly = true;
             // 
             // profitColumn
             // 
             this.profitColumn.HeaderText = "Profit";
+            this.profitColumn.MinimumWidth = 10;
             this.profitColumn.Name = "profitColumn";
             this.profitColumn.ReadOnly = true;
             // 
@@ -94,7 +100,7 @@ namespace Growmity
             // 
             this.backButton.Location = new System.Drawing.Point(1074, 38);
             this.backButton.Name = "backButton";
-            this.backButton.Size = new System.Drawing.Size(120, 38);
+            this.backButton.Size = new System.Drawing.Size(120, 44);
             this.backButton.TabIndex = 3;
             this.backButton.Text = "Back";
             this.backButton.UseVisualStyleBackColor = true;
@@ -102,9 +108,9 @@ namespace Growmity
             // 
             // Form14
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(216, 191, 216);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.communitiesGrid);
@@ -117,6 +123,7 @@ namespace Growmity
             ((System.ComponentModel.ISupportInitialize)(this.communitiesGrid)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         private System.Windows.Forms.Label titleLabel;
