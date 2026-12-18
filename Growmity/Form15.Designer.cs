@@ -1,0 +1,131 @@
+namespace Growmity
+{
+    partial class Form15
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.titleLabel = new System.Windows.Forms.Label();
+            this.descriptionLabel = new System.Windows.Forms.Label();
+            this.membershipsGrid = new System.Windows.Forms.DataGridView();
+            this.communityColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.roleColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.joinedDateColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.statusColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.backButton = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.membershipsGrid)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // titleLabel
+            // 
+            this.titleLabel.AutoSize = true;
+            this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
+            this.titleLabel.Location = new System.Drawing.Point(80, 35);
+            this.titleLabel.Name = "titleLabel";
+            this.titleLabel.Size = new System.Drawing.Size(293, 45);
+            this.titleLabel.TabIndex = 0;
+            this.titleLabel.Text = "Communities I joined";
+            // 
+            // descriptionLabel
+            // 
+            this.descriptionLabel.AutoSize = true;
+            this.descriptionLabel.Location = new System.Drawing.Point(86, 91);
+            this.descriptionLabel.Name = "descriptionLabel";
+            this.descriptionLabel.Size = new System.Drawing.Size(247, 19);
+            this.descriptionLabel.TabIndex = 1;
+            this.descriptionLabel.Text = "Your membership details. Data is UI-only.";
+            // 
+            // membershipsGrid
+            // 
+            this.membershipsGrid.AllowUserToAddRows = false;
+            this.membershipsGrid.AllowUserToDeleteRows = false;
+            this.membershipsGrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.membershipsGrid.BackgroundColor = System.Drawing.Color.White;
+            this.membershipsGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.membershipsGrid.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.communityColumn,
+            this.roleColumn,
+            this.joinedDateColumn,
+            this.statusColumn});
+            this.membershipsGrid.Location = new System.Drawing.Point(86, 145);
+            this.membershipsGrid.MultiSelect = false;
+            this.membershipsGrid.Name = "membershipsGrid";
+            this.membershipsGrid.ReadOnly = true;
+            this.membershipsGrid.RowHeadersVisible = false;
+            this.membershipsGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.membershipsGrid.Size = new System.Drawing.Size(1108, 470);
+            this.membershipsGrid.TabIndex = 2;
+            // 
+            // communityColumn
+            // 
+            this.communityColumn.HeaderText = "Community";
+            this.communityColumn.Name = "communityColumn";
+            this.communityColumn.ReadOnly = true;
+            // 
+            // roleColumn
+            // 
+            this.roleColumn.HeaderText = "My role";
+            this.roleColumn.Name = "roleColumn";
+            this.roleColumn.ReadOnly = true;
+            // 
+            // joinedDateColumn
+            // 
+            this.joinedDateColumn.HeaderText = "Joined date";
+            this.joinedDateColumn.Name = "joinedDateColumn";
+            this.joinedDateColumn.ReadOnly = true;
+            // 
+            // statusColumn
+            // 
+            this.statusColumn.HeaderText = "Status";
+            this.statusColumn.Name = "statusColumn";
+            this.statusColumn.ReadOnly = true;
+            // 
+            // backButton
+            // 
+            this.backButton.Location = new System.Drawing.Point(1074, 38);
+            this.backButton.Name = "backButton";
+            this.backButton.Size = new System.Drawing.Size(120, 38);
+            this.backButton.TabIndex = 3;
+            this.backButton.Text = "Back";
+            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.Click += new System.EventHandler(this.BackButton_Click);
+            // 
+            // Form15
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(216, 191, 216);
+            this.ClientSize = new System.Drawing.Size(1280, 769);
+            this.Controls.Add(this.backButton);
+            this.Controls.Add(this.membershipsGrid);
+            this.Controls.Add(this.descriptionLabel);
+            this.Controls.Add(this.titleLabel);
+            this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.Name = "Form15";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.Text = "Communities I joined";
+            ((System.ComponentModel.ISupportInitialize)(this.membershipsGrid)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+
+        private System.Windows.Forms.Label titleLabel;
+        private System.Windows.Forms.Label descriptionLabel;
+        private System.Windows.Forms.DataGridView membershipsGrid;
+        private System.Windows.Forms.DataGridViewTextBoxColumn communityColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn roleColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn joinedDateColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn statusColumn;
+        private System.Windows.Forms.Button backButton;
+    }
+}
