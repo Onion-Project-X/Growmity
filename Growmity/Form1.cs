@@ -1,11 +1,7 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace Growmity
@@ -17,50 +13,81 @@ namespace Growmity
             InitializeComponent();
             label1.BackColor = Color.Transparent;
             label2.BackColor = Color.Transparent;
+            radioButton1.Checked = true;
         }
 
-        private void Form1_Load(object sender, EventArgs e)
-        {
-
-        }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void button1_Click(object sender, EventArgs e)
-        {
-
-        }
+        private void Form1_Load(object sender, EventArgs e) { }
+        private void textBox1_TextChanged(object sender, EventArgs e) { }
+        private void label2_Click(object sender, EventArgs e) { }
+        private void button1_Click(object sender, EventArgs e) { }
+        private void radioButton2_CheckedChanged(object sender, EventArgs e) { }
 
         private void SignInButton_Click(object sender, EventArgs e)
         {
-            if (radioButton1.Checked)
+            string role = radioButton1.Checked ? "User"
+                        : radioButton2.Checked ? "Manager"
+                        : radioButton3.Checked ? "Admin" : "";
+
+            string loginInput = textBox1.Text.Trim();
+            string password = textBox2.Text.Trim();
+
+            if (string.IsNullOrEmpty(role) || string.IsNullOrEmpty(loginInput) || string.IsNullOrEmpty(password))
             {
-                using (var userForm = new Form3())
-                {
-                    userForm.ShowDialog(this);
-                }
+                MessageBox.Show("Please select a role and enter your ID/Email and password.", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
             }
-            else if (radioButton2.Checked)
+
+            try
             {
-                using (var managerForm = new Form7())
+                string query = @"
+                    SELECT UserId, FullName, Email, Role, Status
+                    FROM Users
+                    WHERE (Email = @Input OR CAST(UserId AS NVARCHAR(20)) = @Input)
+                      AND PasswordHash = @Password
+                      AND Role = @Role";
+
+                DataTable dt = DbHelper.ExecuteQuery(query,
+                    new SqlParameter("@Input", loginInput),
+                    new SqlParameter("@Password", password),
+                    new SqlParameter("@Role", role));
+
+                if (dt.Rows.Count == 0)
                 {
-                    managerForm.ShowDialog(this);
+                    MessageBox.Show("Invalid credentials or wrong role selected.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
                 }
+
+                DataRow row = dt.Rows[0];
+                if (row["Status"].ToString() != "Active")
+                {
+                    MessageBox.Show("Your account is currently " + row["Status"] + ".", "Account Restricted", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
+
+                Session.UserId = Convert.ToInt32(row["UserId"]);
+                Session.FullName = row["FullName"].ToString();
+                Session.Email = row["Email"].ToString();
+                Session.Role = row["Role"].ToString();
+
+                if (role == "User")
+                {
+                    using (var userForm = new Form3()) userForm.ShowDialog(this);
+                }
+                else if (role == "Manager")
+                {
+                    using (var managerForm = new Form7()) managerForm.ShowDialog(this);
+                }
+                else if (role == "Admin")
+                {
+                    using (var adminForm = new Form13()) adminForm.ShowDialog(this);
+                }
+
+                Session.Clear();
+                textBox2.Clear();
             }
-            else if (radioButton3.Checked)
+            catch (Exception ex)
             {
-                using (var adminForm = new Form13())
-                {
-                    adminForm.ShowDialog(this);
-                }
+                MessageBox.Show("Database error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -70,11 +97,6 @@ namespace Growmity
             {
                 signUpForm.ShowDialog(this);
             }
-        }
-
-        private void radioButton2_CheckedChanged(object sender, EventArgs e)
-        {
-
         }
     }
 }

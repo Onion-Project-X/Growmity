@@ -104,6 +104,7 @@
             this.addMoneyButton.TabIndex = 1;
             this.addMoneyButton.Text = "Add money";
             this.addMoneyButton.UseVisualStyleBackColor = false;
+            this.addMoneyButton.Click += new System.EventHandler(this.addMoneyButton_Click);
             // 
             // investmentGroupBox
             // 
@@ -161,7 +162,7 @@
             this.communityDescriptionLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
             this.communityDescriptionLabel.Location = new System.Drawing.Point(35, 57);
             this.communityDescriptionLabel.Name = "communityDescriptionLabel";
-            this.communityDescriptionLabel.Size = new System.Drawing.Size(316, 21);
+            this.communityDescriptionLabel.Size = new System.Drawing.Size(585, 45);
             this.communityDescriptionLabel.TabIndex = 0;
             this.communityDescriptionLabel.Text = "Find a community or manage your own.";
             // 
@@ -201,7 +202,7 @@
             // 
             // Form3
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);

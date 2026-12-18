@@ -37,6 +37,7 @@ namespace Growmity
             this.titleLabel.Size = new System.Drawing.Size(540, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "My communities";
+            this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
             // 
             // descriptionLabel
             // 
@@ -48,6 +49,16 @@ namespace Growmity
             this.descriptionLabel.Size = new System.Drawing.Size(655, 41);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "View your communities, investments, and profit.";
+            // 
+            // backButton
+            // 
+            this.backButton.Location = new System.Drawing.Point(1100, 38);
+            this.backButton.Name = "backButton";
+            this.backButton.Size = new System.Drawing.Size(115, 38);
+            this.backButton.TabIndex = 3;
+            this.backButton.Text = "Back";
+            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // communitiesDataGridView
             // 
@@ -83,19 +94,9 @@ namespace Growmity
             this.profitColumn.MinimumWidth = 8;
             this.profitColumn.Name = "profitColumn";
             // 
-            // backButton
-            // 
-            this.backButton.Location = new System.Drawing.Point(1100, 38);
-            this.backButton.Name = "backButton";
-            this.backButton.Size = new System.Drawing.Size(115, 38);
-            this.backButton.TabIndex = 3;
-            this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
-            this.backButton.Click += new System.EventHandler(this.BackButton_Click);
-            // 
             // Form4
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
