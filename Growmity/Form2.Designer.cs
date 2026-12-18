@@ -79,8 +79,7 @@
             this.fullNameTextBox.Name = "fullNameTextBox";
             this.fullNameTextBox.Size = new System.Drawing.Size(360, 43);
             this.fullNameTextBox.TabIndex = 0;
-            this.fullNameTextBox.TextChanged += new System.EventHandler(this.fullNameTextBox_TextChanged);
-            // 
+           
             // emailLabel
             // 
             this.emailLabel.AutoSize = true;

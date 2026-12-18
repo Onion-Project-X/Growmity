@@ -40,7 +40,7 @@ namespace Growmity
             this.titleLabel.Size = new System.Drawing.Size(841, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Apply to join a community";
-            this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
+           
             // 
             // descriptionLabel
             // 

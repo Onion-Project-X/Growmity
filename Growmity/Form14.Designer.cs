@@ -44,8 +44,7 @@ namespace Growmity
             this.descriptionLabel.Size = new System.Drawing.Size(550, 37);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Managed community details. Data is UI-only.";
-            this.descriptionLabel.Click += new System.EventHandler(this.descriptionLabel_Click);
-            // 
+           
             // communitiesGrid
             // 
             this.communitiesGrid.AllowUserToAddRows = false;

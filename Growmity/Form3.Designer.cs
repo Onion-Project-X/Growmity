@@ -104,8 +104,7 @@
             this.addMoneyButton.TabIndex = 1;
             this.addMoneyButton.Text = "Add money";
             this.addMoneyButton.UseVisualStyleBackColor = false;
-            this.addMoneyButton.Click += new System.EventHandler(this.addMoneyButton_Click);
-            // 
+           
             // investmentGroupBox
             // 
             this.investmentGroupBox.Controls.Add(this.investedAmountLabel);

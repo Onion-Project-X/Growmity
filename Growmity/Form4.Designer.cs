@@ -37,8 +37,7 @@ namespace Growmity
             this.titleLabel.Size = new System.Drawing.Size(540, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "My communities";
-            this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
-            // 
+             
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
