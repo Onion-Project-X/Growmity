@@ -96,7 +96,16 @@ namespace Growmity
             using (var signUpForm = new Form2())
             {
                 signUpForm.ShowDialog(this);
+                this.Hide();
+                Form2 f2 = new Form2();
+                f2.Show();
             }
+
+        }
+
+        private void Form1_Load_1(object sender, EventArgs e)
+        {
+
         }
     }
 }
