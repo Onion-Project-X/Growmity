@@ -51,7 +51,7 @@
             // label1
             // 
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(362, 332);
+            this.label1.Location = new System.Drawing.Point(403, 332);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(110, 41);
             this.label1.TabIndex = 2;
@@ -61,7 +61,7 @@
             // label2
             // 
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(362, 405);
+            this.label2.Location = new System.Drawing.Point(359, 402);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(151, 40);
             this.label2.TabIndex = 3;
