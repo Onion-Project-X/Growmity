@@ -37,10 +37,10 @@ namespace Growmity
             this.titleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.titleLabel.Location = new System.Drawing.Point(27, 38);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(575, 86);
+            this.titleLabel.Size = new System.Drawing.Size(358, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Join a community";
-           
+            // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
@@ -48,18 +48,20 @@ namespace Growmity
             this.descriptionLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
             this.descriptionLabel.Location = new System.Drawing.Point(35, 131);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(822, 37);
+            this.descriptionLabel.Size = new System.Drawing.Size(528, 23);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Available communities and their investment details will appear here.";
             // 
             // backButton
             // 
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(105)))), ((int)(((byte)(78)))));
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.backButton.Location = new System.Drawing.Point(1100, 38);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(115, 43);
             this.backButton.TabIndex = 4;
             this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // communitiesDataGridView
@@ -132,14 +134,14 @@ namespace Growmity
             this.joinCommunityButton.Name = "joinCommunityButton";
             this.joinCommunityButton.Size = new System.Drawing.Size(230, 44);
             this.joinCommunityButton.TabIndex = 3;
-            this.joinCommunityButton.Text = "Join selected community";
+            this.joinCommunityButton.Text = "Join Selected Community";
             this.joinCommunityButton.UseVisualStyleBackColor = false;
             // 
             // Form5
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(186)))), ((int)(((byte)(237)))), ((int)(((byte)(145)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.joinCommunityButton);
@@ -147,6 +149,7 @@ namespace Growmity
             this.Controls.Add(this.descriptionLabel);
             this.Controls.Add(this.titleLabel);
             this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.Name = "Form5";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Join a community";

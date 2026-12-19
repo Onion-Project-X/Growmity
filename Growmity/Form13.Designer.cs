@@ -74,7 +74,7 @@ namespace Growmity
             this.titleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.titleLabel.Location = new System.Drawing.Point(36, -1);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(574, 86);
+            this.titleLabel.Size = new System.Drawing.Size(360, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Admin dashboard";
             // 
@@ -84,34 +84,36 @@ namespace Growmity
             this.subtitleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
             this.subtitleLabel.Location = new System.Drawing.Point(44, 72);
             this.subtitleLabel.Name = "subtitleLabel";
-            this.subtitleLabel.Size = new System.Drawing.Size(751, 37);
+            this.subtitleLabel.Size = new System.Drawing.Size(483, 23);
             this.subtitleLabel.TabIndex = 1;
             this.subtitleLabel.Text = "Review communities, applications, members, and investments.";
             // 
             // backButton
             // 
-            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
             this.backButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.backButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.backButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.backButton.Location = new System.Drawing.Point(970, 27);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(120, 49);
             this.backButton.TabIndex = 2;
             this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // logOutButton
             // 
-            this.logOutButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
+            this.logOutButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
             this.logOutButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.logOutButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
+            this.logOutButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.logOutButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.logOutButton.Location = new System.Drawing.Point(1110, 27);
             this.logOutButton.Name = "logOutButton";
             this.logOutButton.Size = new System.Drawing.Size(120, 49);
             this.logOutButton.TabIndex = 4;
             this.logOutButton.Text = "Log out";
-            this.logOutButton.UseVisualStyleBackColor = true;
+            this.logOutButton.UseVisualStyleBackColor = false;
             this.logOutButton.Click += new System.EventHandler(this.LogOutButton_Click);
             // 
             // adminTabs
@@ -132,10 +134,10 @@ namespace Growmity
             this.communitiesTab.Controls.Add(this.communitiesGrid);
             this.communitiesTab.Controls.Add(this.editCommunityButton);
             this.communitiesTab.Controls.Add(this.deleteCommunityButton);
-            this.communitiesTab.Location = new System.Drawing.Point(8, 51);
+            this.communitiesTab.Location = new System.Drawing.Point(4, 32);
             this.communitiesTab.Name = "communitiesTab";
             this.communitiesTab.Padding = new System.Windows.Forms.Padding(12);
-            this.communitiesTab.Size = new System.Drawing.Size(1171, 561);
+            this.communitiesTab.Size = new System.Drawing.Size(1179, 584);
             this.communitiesTab.TabIndex = 0;
             this.communitiesTab.Text = "All communities";
             this.communitiesTab.UseVisualStyleBackColor = true;
@@ -145,7 +147,7 @@ namespace Growmity
             this.communitiesGrid.AllowUserToAddRows = false;
             this.communitiesGrid.AllowUserToDeleteRows = false;
             this.communitiesGrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.communitiesGrid.BackgroundColor = System.Drawing.Color.White;
+            this.communitiesGrid.BackgroundColor = System.Drawing.SystemColors.MenuBar;
             this.communitiesGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.communitiesGrid.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.communityNameColumn,
@@ -200,28 +202,30 @@ namespace Growmity
             // 
             // editCommunityButton
             // 
-            this.editCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
+            this.editCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
             this.editCommunityButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.editCommunityButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
+            this.editCommunityButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.editCommunityButton.ForeColor = System.Drawing.Color.White;
             this.editCommunityButton.Location = new System.Drawing.Point(15, 492);
             this.editCommunityButton.Name = "editCommunityButton";
             this.editCommunityButton.Size = new System.Drawing.Size(190, 42);
             this.editCommunityButton.TabIndex = 1;
             this.editCommunityButton.Text = "Manage selected community";
-            this.editCommunityButton.UseVisualStyleBackColor = true;
+            this.editCommunityButton.UseVisualStyleBackColor = false;
             this.editCommunityButton.Click += new System.EventHandler(this.editCommunityButton_Click);
             // 
             // deleteCommunityButton
             // 
-            this.deleteCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
+            this.deleteCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
             this.deleteCommunityButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.deleteCommunityButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
+            this.deleteCommunityButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.deleteCommunityButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.deleteCommunityButton.Location = new System.Drawing.Point(227, 492);
             this.deleteCommunityButton.Name = "deleteCommunityButton";
             this.deleteCommunityButton.Size = new System.Drawing.Size(190, 42);
             this.deleteCommunityButton.TabIndex = 2;
             this.deleteCommunityButton.Text = "Delete selected community";
-            this.deleteCommunityButton.UseVisualStyleBackColor = true;
+            this.deleteCommunityButton.UseVisualStyleBackColor = false;
             // 
             // applicationsTab
             // 
@@ -229,10 +233,10 @@ namespace Growmity
             this.applicationsTab.Controls.Add(this.reviewApplicationButton);
             this.applicationsTab.Controls.Add(this.approveApplicationButton);
             this.applicationsTab.Controls.Add(this.rejectApplicationButton);
-            this.applicationsTab.Location = new System.Drawing.Point(8, 51);
+            this.applicationsTab.Location = new System.Drawing.Point(4, 32);
             this.applicationsTab.Name = "applicationsTab";
             this.applicationsTab.Padding = new System.Windows.Forms.Padding(12);
-            this.applicationsTab.Size = new System.Drawing.Size(1171, 561);
+            this.applicationsTab.Size = new System.Drawing.Size(1179, 584);
             this.applicationsTab.TabIndex = 1;
             this.applicationsTab.Text = "Community applications";
             this.applicationsTab.UseVisualStyleBackColor = true;
@@ -335,10 +339,10 @@ namespace Growmity
             // 
             this.membersTab.Controls.Add(this.membersGrid);
             this.membersTab.Controls.Add(this.manageMemberButton);
-            this.membersTab.Location = new System.Drawing.Point(8, 51);
+            this.membersTab.Location = new System.Drawing.Point(4, 32);
             this.membersTab.Name = "membersTab";
             this.membersTab.Padding = new System.Windows.Forms.Padding(12);
-            this.membersTab.Size = new System.Drawing.Size(1171, 561);
+            this.membersTab.Size = new System.Drawing.Size(1179, 584);
             this.membersTab.TabIndex = 2;
             this.membersTab.Text = "Members and managers";
             this.membersTab.UseVisualStyleBackColor = true;
@@ -409,10 +413,10 @@ namespace Growmity
             // 
             this.investmentsTab.Controls.Add(this.investmentsGrid);
             this.investmentsTab.Controls.Add(this.reviewInvestmentButton);
-            this.investmentsTab.Location = new System.Drawing.Point(8, 51);
+            this.investmentsTab.Location = new System.Drawing.Point(4, 32);
             this.investmentsTab.Name = "investmentsTab";
             this.investmentsTab.Padding = new System.Windows.Forms.Padding(12);
-            this.investmentsTab.Size = new System.Drawing.Size(1171, 561);
+            this.investmentsTab.Size = new System.Drawing.Size(1179, 584);
             this.investmentsTab.TabIndex = 3;
             this.investmentsTab.Text = "Investments";
             this.investmentsTab.UseVisualStyleBackColor = true;
@@ -439,6 +443,7 @@ namespace Growmity
             this.investmentsGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.investmentsGrid.Size = new System.Drawing.Size(1135, 430);
             this.investmentsGrid.TabIndex = 0;
+            this.investmentsGrid.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.investmentsGrid_CellContentClick);
             // 
             // investmentCommunityColumn
             // 
@@ -477,21 +482,21 @@ namespace Growmity
             // 
             // reviewInvestmentButton
             // 
-            this.reviewInvestmentButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(179)))), ((int)(((byte)(158)))), ((int)(((byte)(181)))));
+            this.reviewInvestmentButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
             this.reviewInvestmentButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.reviewInvestmentButton.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
+            this.reviewInvestmentButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.reviewInvestmentButton.Location = new System.Drawing.Point(20, 478);
             this.reviewInvestmentButton.Name = "reviewInvestmentButton";
             this.reviewInvestmentButton.Size = new System.Drawing.Size(190, 42);
             this.reviewInvestmentButton.TabIndex = 1;
             this.reviewInvestmentButton.Text = "Review selected investment";
-            this.reviewInvestmentButton.UseVisualStyleBackColor = true;
+            this.reviewInvestmentButton.UseVisualStyleBackColor = false;
             // 
             // Form13
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.adminTabs);
             this.Controls.Add(this.logOutButton);

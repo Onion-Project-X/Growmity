@@ -32,16 +32,16 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(80, 35);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(681, 86);
+            this.titleLabel.Size = new System.Drawing.Size(424, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Communities I joined";
-           
+            // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(88, 121);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(505, 37);
+            this.descriptionLabel.Size = new System.Drawing.Size(324, 23);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Your membership details. Data is UI-only.";
             // 
@@ -50,7 +50,7 @@ namespace Growmity
             this.membershipsGrid.AllowUserToAddRows = false;
             this.membershipsGrid.AllowUserToDeleteRows = false;
             this.membershipsGrid.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.membershipsGrid.BackgroundColor = System.Drawing.Color.White;
+            this.membershipsGrid.BackgroundColor = System.Drawing.SystemColors.MenuBar;
             this.membershipsGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.membershipsGrid.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.communityColumn,
@@ -97,19 +97,22 @@ namespace Growmity
             // 
             // backButton
             // 
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.backButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.backButton.Location = new System.Drawing.Point(1074, 38);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(120, 38);
             this.backButton.TabIndex = 3;
             this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // Form15
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.membershipsGrid);

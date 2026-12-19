@@ -68,5 +68,10 @@ namespace Growmity
                 MessageBox.Show("Error submitting application: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+
+        private void descriptionLabel_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

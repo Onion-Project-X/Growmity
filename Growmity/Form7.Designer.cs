@@ -72,12 +72,13 @@ namespace Growmity
             this.titleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.titleLabel.Location = new System.Drawing.Point(38, 22);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(641, 86);
+            this.titleLabel.Size = new System.Drawing.Size(404, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Manager dashboard";
             // 
             // backButton
             // 
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.backButton.Location = new System.Drawing.Point(970, 27);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(120, 52);
@@ -88,17 +89,18 @@ namespace Growmity
             // 
             // logOutButton
             // 
+            this.logOutButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.logOutButton.Location = new System.Drawing.Point(1110, 27);
             this.logOutButton.Name = "logOutButton";
             this.logOutButton.Size = new System.Drawing.Size(120, 52);
             this.logOutButton.TabIndex = 7;
-            this.logOutButton.Text = "Log out";
+            this.logOutButton.Text = "Log Out";
             this.logOutButton.UseVisualStyleBackColor = true;
             this.logOutButton.Click += new System.EventHandler(this.LogOutButton_Click);
             // 
             // reviewRequestsButton
             // 
-            this.reviewRequestsButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(86)))), ((int)(((byte)(66)))), ((int)(((byte)(104)))));
+            this.reviewRequestsButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(107)))), ((int)(((byte)(54)))));
             this.reviewRequestsButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.reviewRequestsButton.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.reviewRequestsButton.ForeColor = System.Drawing.Color.White;
@@ -106,13 +108,13 @@ namespace Growmity
             this.reviewRequestsButton.Name = "reviewRequestsButton";
             this.reviewRequestsButton.Size = new System.Drawing.Size(400, 100);
             this.reviewRequestsButton.TabIndex = 2;
-            this.reviewRequestsButton.Text = "Review member requests";
+            this.reviewRequestsButton.Text = "Review Member Requests";
             this.reviewRequestsButton.UseVisualStyleBackColor = false;
             this.reviewRequestsButton.Click += new System.EventHandler(this.ReviewMemberRequestButton_Click);
             // 
             // managedCommunitiesButton
             // 
-            this.managedCommunitiesButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(86)))), ((int)(((byte)(66)))), ((int)(((byte)(104)))));
+            this.managedCommunitiesButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(107)))), ((int)(((byte)(54)))));
             this.managedCommunitiesButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.managedCommunitiesButton.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.managedCommunitiesButton.ForeColor = System.Drawing.Color.White;
@@ -120,13 +122,13 @@ namespace Growmity
             this.managedCommunitiesButton.Name = "managedCommunitiesButton";
             this.managedCommunitiesButton.Size = new System.Drawing.Size(400, 100);
             this.managedCommunitiesButton.TabIndex = 3;
-            this.managedCommunitiesButton.Text = "Communities I manage";
+            this.managedCommunitiesButton.Text = "Communities I Manage";
             this.managedCommunitiesButton.UseVisualStyleBackColor = false;
             this.managedCommunitiesButton.Click += new System.EventHandler(this.ManagedCommunitiesButton_Click);
             // 
             // investButton
             // 
-            this.investButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(86)))), ((int)(((byte)(66)))), ((int)(((byte)(104)))));
+            this.investButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(107)))), ((int)(((byte)(54)))));
             this.investButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.investButton.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.investButton.ForeColor = System.Drawing.Color.White;
@@ -134,13 +136,13 @@ namespace Growmity
             this.investButton.Name = "investButton";
             this.investButton.Size = new System.Drawing.Size(400, 100);
             this.investButton.TabIndex = 4;
-            this.investButton.Text = "Invest in a managed community";
+            this.investButton.Text = "Invest In A Managed Community";
             this.investButton.UseVisualStyleBackColor = false;
             this.investButton.Click += new System.EventHandler(this.InvestInManagedCommunityButton_Click);
             // 
             // applyCommunityButton
             // 
-            this.applyCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(86)))), ((int)(((byte)(66)))), ((int)(((byte)(104)))));
+            this.applyCommunityButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(107)))), ((int)(((byte)(54)))));
             this.applyCommunityButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.applyCommunityButton.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.applyCommunityButton.ForeColor = System.Drawing.Color.White;
@@ -148,13 +150,13 @@ namespace Growmity
             this.applyCommunityButton.Name = "applyCommunityButton";
             this.applyCommunityButton.Size = new System.Drawing.Size(400, 100);
             this.applyCommunityButton.TabIndex = 5;
-            this.applyCommunityButton.Text = "Apply to join a community";
+            this.applyCommunityButton.Text = "Apply To Join A Community";
             this.applyCommunityButton.UseVisualStyleBackColor = false;
             this.applyCommunityButton.Click += new System.EventHandler(this.ApplyToJoinButton_Click);
             // 
             // membershipsButton
             // 
-            this.membershipsButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(86)))), ((int)(((byte)(66)))), ((int)(((byte)(104)))));
+            this.membershipsButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(107)))), ((int)(((byte)(54)))));
             this.membershipsButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.membershipsButton.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
             this.membershipsButton.ForeColor = System.Drawing.Color.White;
@@ -162,7 +164,7 @@ namespace Growmity
             this.membershipsButton.Name = "membershipsButton";
             this.membershipsButton.Size = new System.Drawing.Size(400, 100);
             this.membershipsButton.TabIndex = 6;
-            this.membershipsButton.Text = "Communities I have joined";
+            this.membershipsButton.Text = "Communities I Have Joined";
             this.membershipsButton.UseVisualStyleBackColor = false;
             this.membershipsButton.Click += new System.EventHandler(this.MembershipsButton_Click);
             // 
@@ -469,9 +471,9 @@ namespace Growmity
             // 
             // Form7
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(186)))), ((int)(((byte)(237)))), ((int)(((byte)(145)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.logOutButton);
             this.Controls.Add(this.membershipsButton);

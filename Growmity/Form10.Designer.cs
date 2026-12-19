@@ -37,17 +37,16 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(140, 30);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(841, 86);
+            this.titleLabel.Size = new System.Drawing.Size(524, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Apply to join a community";
-           
             // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(148, 116);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(918, 37);
+            this.descriptionLabel.Size = new System.Drawing.Size(592, 23);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Choose a community and provide details for the manager to review. UI only.";
             // 
@@ -56,17 +55,18 @@ namespace Growmity
             this.communityLabel.AutoSize = true;
             this.communityLabel.Location = new System.Drawing.Point(145, 139);
             this.communityLabel.Name = "communityLabel";
-            this.communityLabel.Size = new System.Drawing.Size(155, 37);
+            this.communityLabel.Size = new System.Drawing.Size(99, 23);
             this.communityLabel.TabIndex = 2;
             this.communityLabel.Text = "Community";
             // 
             // communityComboBox
             // 
+            this.communityComboBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.communityComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.communityComboBox.FormattingEnabled = true;
             this.communityComboBox.Location = new System.Drawing.Point(145, 179);
             this.communityComboBox.Name = "communityComboBox";
-            this.communityComboBox.Size = new System.Drawing.Size(990, 45);
+            this.communityComboBox.Size = new System.Drawing.Size(990, 31);
             this.communityComboBox.TabIndex = 0;
             // 
             // managerLabel
@@ -74,15 +74,16 @@ namespace Growmity
             this.managerLabel.AutoSize = true;
             this.managerLabel.Location = new System.Drawing.Point(145, 217);
             this.managerLabel.Name = "managerLabel";
-            this.managerLabel.Size = new System.Drawing.Size(123, 37);
+            this.managerLabel.Size = new System.Drawing.Size(78, 23);
             this.managerLabel.TabIndex = 4;
             this.managerLabel.Text = "Manager";
             // 
             // managerTextBox
             // 
+            this.managerTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.managerTextBox.Location = new System.Drawing.Point(145, 257);
             this.managerTextBox.Name = "managerTextBox";
-            this.managerTextBox.Size = new System.Drawing.Size(990, 43);
+            this.managerTextBox.Size = new System.Drawing.Size(990, 30);
             this.managerTextBox.TabIndex = 1;
             // 
             // reasonLabel
@@ -90,12 +91,13 @@ namespace Growmity
             this.reasonLabel.AutoSize = true;
             this.reasonLabel.Location = new System.Drawing.Point(145, 293);
             this.reasonLabel.Name = "reasonLabel";
-            this.reasonLabel.Size = new System.Drawing.Size(323, 37);
+            this.reasonLabel.Size = new System.Drawing.Size(208, 23);
             this.reasonLabel.TabIndex = 6;
             this.reasonLabel.Text = "Why join this community?";
             // 
             // reasonTextBox
             // 
+            this.reasonTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.reasonTextBox.Location = new System.Drawing.Point(145, 333);
             this.reasonTextBox.Multiline = true;
             this.reasonTextBox.Name = "reasonTextBox";
@@ -108,12 +110,13 @@ namespace Growmity
             this.experienceLabel.AutoSize = true;
             this.experienceLabel.Location = new System.Drawing.Point(138, 473);
             this.experienceLabel.Name = "experienceLabel";
-            this.experienceLabel.Size = new System.Drawing.Size(347, 37);
+            this.experienceLabel.Size = new System.Drawing.Size(222, 23);
             this.experienceLabel.TabIndex = 8;
             this.experienceLabel.Text = "Relevant experience or skills";
             // 
             // experienceTextBox
             // 
+            this.experienceTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.experienceTextBox.Location = new System.Drawing.Point(145, 513);
             this.experienceTextBox.Multiline = true;
             this.experienceTextBox.Name = "experienceTextBox";
@@ -123,28 +126,34 @@ namespace Growmity
             // 
             // submitApplicationButton
             // 
+            this.submitApplicationButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
+            this.submitApplicationButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.submitApplicationButton.ForeColor = System.Drawing.SystemColors.Control;
             this.submitApplicationButton.Location = new System.Drawing.Point(145, 666);
             this.submitApplicationButton.Name = "submitApplicationButton";
             this.submitApplicationButton.Size = new System.Drawing.Size(240, 42);
             this.submitApplicationButton.TabIndex = 4;
-            this.submitApplicationButton.Text = "Submit join application";
-            this.submitApplicationButton.UseVisualStyleBackColor = true;
+            this.submitApplicationButton.Text = "Submit Join Application";
+            this.submitApplicationButton.UseVisualStyleBackColor = false;
             // 
             // backButton
             // 
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.backButton.ForeColor = System.Drawing.SystemColors.Control;
             this.backButton.Location = new System.Drawing.Point(1015, 37);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(120, 46);
             this.backButton.TabIndex = 5;
             this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // Form10
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.submitApplicationButton);
@@ -159,6 +168,7 @@ namespace Growmity
             this.Controls.Add(this.descriptionLabel);
             this.Controls.Add(this.titleLabel);
             this.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.Name = "Form10";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Apply to join a community";

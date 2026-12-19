@@ -35,7 +35,7 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(140, 30);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(540, 86);
+            this.titleLabel.Size = new System.Drawing.Size(339, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Approve request";
             // 
@@ -44,7 +44,7 @@ namespace Growmity
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(148, 116);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(813, 37);
+            this.descriptionLabel.Size = new System.Drawing.Size(520, 23);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Review the request details before approving. No data will be saved.";
             // 
@@ -53,7 +53,7 @@ namespace Growmity
             this.applicantLabel.AutoSize = true;
             this.applicantLabel.Location = new System.Drawing.Point(145, 155);
             this.applicantLabel.Name = "applicantLabel";
-            this.applicantLabel.Size = new System.Drawing.Size(130, 37);
+            this.applicantLabel.Size = new System.Drawing.Size(82, 23);
             this.applicantLabel.TabIndex = 2;
             this.applicantLabel.Text = "Applicant";
             // 
@@ -62,7 +62,7 @@ namespace Growmity
             this.applicantValueLabel.AutoSize = true;
             this.applicantValueLabel.Location = new System.Drawing.Point(330, 155);
             this.applicantValueLabel.Name = "applicantValueLabel";
-            this.applicantValueLabel.Size = new System.Drawing.Size(166, 37);
+            this.applicantValueLabel.Size = new System.Drawing.Size(106, 23);
             this.applicantValueLabel.TabIndex = 3;
             this.applicantValueLabel.Text = "Not selected";
             // 
@@ -71,7 +71,7 @@ namespace Growmity
             this.communityLabel.AutoSize = true;
             this.communityLabel.Location = new System.Drawing.Point(145, 206);
             this.communityLabel.Name = "communityLabel";
-            this.communityLabel.Size = new System.Drawing.Size(155, 37);
+            this.communityLabel.Size = new System.Drawing.Size(99, 23);
             this.communityLabel.TabIndex = 4;
             this.communityLabel.Text = "Community";
             // 
@@ -80,7 +80,7 @@ namespace Growmity
             this.communityValueLabel.AutoSize = true;
             this.communityValueLabel.Location = new System.Drawing.Point(330, 206);
             this.communityValueLabel.Name = "communityValueLabel";
-            this.communityValueLabel.Size = new System.Drawing.Size(166, 37);
+            this.communityValueLabel.Size = new System.Drawing.Size(106, 23);
             this.communityValueLabel.TabIndex = 5;
             this.communityValueLabel.Text = "Not selected";
             // 
@@ -89,12 +89,13 @@ namespace Growmity
             this.reviewNotesLabel.AutoSize = true;
             this.reviewNotesLabel.Location = new System.Drawing.Point(138, 258);
             this.reviewNotesLabel.Name = "reviewNotesLabel";
-            this.reviewNotesLabel.Size = new System.Drawing.Size(172, 37);
+            this.reviewNotesLabel.Size = new System.Drawing.Size(109, 23);
             this.reviewNotesLabel.TabIndex = 6;
             this.reviewNotesLabel.Text = "Review notes";
             // 
             // reviewNotesTextBox
             // 
+            this.reviewNotesTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.reviewNotesTextBox.Location = new System.Drawing.Point(145, 307);
             this.reviewNotesTextBox.Multiline = true;
             this.reviewNotesTextBox.Name = "reviewNotesTextBox";
@@ -102,31 +103,37 @@ namespace Growmity
             this.reviewNotesTextBox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.reviewNotesTextBox.Size = new System.Drawing.Size(990, 220);
             this.reviewNotesTextBox.TabIndex = 7;
-            
+            // 
             // confirmApprovalButton
             // 
+            this.confirmApprovalButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
+            this.confirmApprovalButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.confirmApprovalButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.confirmApprovalButton.Location = new System.Drawing.Point(145, 579);
             this.confirmApprovalButton.Name = "confirmApprovalButton";
             this.confirmApprovalButton.Size = new System.Drawing.Size(220, 42);
             this.confirmApprovalButton.TabIndex = 0;
-            this.confirmApprovalButton.Text = "Confirm approval";
-            this.confirmApprovalButton.UseVisualStyleBackColor = true;
+            this.confirmApprovalButton.Text = "Confirm Approval";
+            this.confirmApprovalButton.UseVisualStyleBackColor = false;
             // 
             // backButton
             // 
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.backButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.backButton.Location = new System.Drawing.Point(1015, 38);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(120, 38);
             this.backButton.TabIndex = 1;
             this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // Form11
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.confirmApprovalButton);

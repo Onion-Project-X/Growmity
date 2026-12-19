@@ -34,10 +34,10 @@ namespace Growmity
             this.titleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.titleLabel.Location = new System.Drawing.Point(48, 34);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(540, 86);
+            this.titleLabel.Size = new System.Drawing.Size(343, 54);
             this.titleLabel.TabIndex = 0;
-            this.titleLabel.Text = "My communities";
-             
+            this.titleLabel.Text = "My Communities";
+            // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
@@ -45,12 +45,13 @@ namespace Growmity
             this.descriptionLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
             this.descriptionLabel.Location = new System.Drawing.Point(56, 120);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(655, 41);
+            this.descriptionLabel.Size = new System.Drawing.Size(414, 25);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "View your communities, investments, and profit.";
             // 
             // backButton
             // 
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.backButton.Location = new System.Drawing.Point(1100, 38);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(115, 38);
@@ -62,7 +63,7 @@ namespace Growmity
             // communitiesDataGridView
             // 
             this.communitiesDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.communitiesDataGridView.BackgroundColor = System.Drawing.Color.White;
+            this.communitiesDataGridView.BackgroundColor = System.Drawing.SystemColors.MenuBar;
             this.communitiesDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.communitiesDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.communityColumn,
@@ -95,9 +96,9 @@ namespace Growmity
             // 
             // Form4
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(186)))), ((int)(((byte)(237)))), ((int)(((byte)(145)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.communitiesDataGridView);

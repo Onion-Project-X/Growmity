@@ -50,9 +50,9 @@ namespace Growmity
             this.titleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.titleLabel.Location = new System.Drawing.Point(46, 9);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(644, 86);
+            this.titleLabel.Size = new System.Drawing.Size(410, 54);
             this.titleLabel.TabIndex = 0;
-            this.titleLabel.Text = "Create a community";
+            this.titleLabel.Text = "Create a Community";
             this.titleLabel.Click += new System.EventHandler(this.titleLabel_Click);
             // 
             // descriptionLabel
@@ -60,39 +60,44 @@ namespace Growmity
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.descriptionLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
-            this.descriptionLabel.Location = new System.Drawing.Point(47, 95);
+            this.descriptionLabel.Location = new System.Drawing.Point(54, 82);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(933, 37);
+            this.descriptionLabel.Size = new System.Drawing.Size(597, 23);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Tell us about your idea. Your application will be reviewed by an administrator.";
+            this.descriptionLabel.Click += new System.EventHandler(this.descriptionLabel_Click);
             // 
             // communityNameLabel
             // 
             this.communityNameLabel.AutoSize = true;
-            this.communityNameLabel.Location = new System.Drawing.Point(54, 148);
+            this.communityNameLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.communityNameLabel.Location = new System.Drawing.Point(54, 162);
             this.communityNameLabel.Name = "communityNameLabel";
-            this.communityNameLabel.Size = new System.Drawing.Size(228, 37);
+            this.communityNameLabel.Size = new System.Drawing.Size(156, 23);
             this.communityNameLabel.TabIndex = 2;
-            this.communityNameLabel.Text = "Community name";
+            this.communityNameLabel.Text = "Community Name";
             // 
             // communityNameTextBox
             // 
+            this.communityNameTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.communityNameTextBox.Location = new System.Drawing.Point(54, 188);
             this.communityNameTextBox.Name = "communityNameTextBox";
-            this.communityNameTextBox.Size = new System.Drawing.Size(540, 43);
+            this.communityNameTextBox.Size = new System.Drawing.Size(540, 30);
             this.communityNameTextBox.TabIndex = 0;
             // 
             // categoryLabel
             // 
             this.categoryLabel.AutoSize = true;
-            this.categoryLabel.Location = new System.Drawing.Point(636, 148);
+            this.categoryLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.categoryLabel.Location = new System.Drawing.Point(639, 162);
             this.categoryLabel.Name = "categoryLabel";
-            this.categoryLabel.Size = new System.Drawing.Size(125, 37);
+            this.categoryLabel.Size = new System.Drawing.Size(84, 23);
             this.categoryLabel.TabIndex = 4;
             this.categoryLabel.Text = "Category";
             // 
             // categoryComboBox
             // 
+            this.categoryComboBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.categoryComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.categoryComboBox.FormattingEnabled = true;
             this.categoryComboBox.Items.AddRange(new object[] {
@@ -103,55 +108,61 @@ namespace Growmity
             "Other"});
             this.categoryComboBox.Location = new System.Drawing.Point(643, 188);
             this.categoryComboBox.Name = "categoryComboBox";
-            this.categoryComboBox.Size = new System.Drawing.Size(540, 45);
+            this.categoryComboBox.Size = new System.Drawing.Size(540, 31);
             this.categoryComboBox.TabIndex = 1;
             // 
             // locationLabel
             // 
             this.locationLabel.AutoSize = true;
-            this.locationLabel.Location = new System.Drawing.Point(51, 234);
+            this.locationLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.locationLabel.Location = new System.Drawing.Point(54, 234);
             this.locationLabel.Name = "locationLabel";
-            this.locationLabel.Size = new System.Drawing.Size(119, 37);
+            this.locationLabel.Size = new System.Drawing.Size(78, 23);
             this.locationLabel.TabIndex = 6;
             this.locationLabel.Text = "Location";
             this.locationLabel.Click += new System.EventHandler(this.locationLabel_Click);
             // 
             // locationTextBox
             // 
+            this.locationTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.locationTextBox.Location = new System.Drawing.Point(54, 275);
             this.locationTextBox.Name = "locationTextBox";
-            this.locationTextBox.Size = new System.Drawing.Size(540, 43);
+            this.locationTextBox.Size = new System.Drawing.Size(540, 30);
             this.locationTextBox.TabIndex = 2;
             this.locationTextBox.TextChanged += new System.EventHandler(this.locationTextBox_TextChanged);
             // 
             // startDateLabel
             // 
             this.startDateLabel.AutoSize = true;
-            this.startDateLabel.Location = new System.Drawing.Point(636, 234);
+            this.startDateLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.startDateLabel.Location = new System.Drawing.Point(639, 234);
             this.startDateLabel.Name = "startDateLabel";
-            this.startDateLabel.Size = new System.Drawing.Size(131, 37);
+            this.startDateLabel.Size = new System.Drawing.Size(93, 23);
             this.startDateLabel.TabIndex = 8;
-            this.startDateLabel.Text = "Start date";
+            this.startDateLabel.Text = "Start Date";
             // 
             // startDatePicker
             // 
+            this.startDatePicker.CalendarMonthBackground = System.Drawing.SystemColors.MenuBar;
             this.startDatePicker.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.startDatePicker.Location = new System.Drawing.Point(643, 275);
+            this.startDatePicker.Location = new System.Drawing.Point(643, 272);
             this.startDatePicker.Name = "startDatePicker";
-            this.startDatePicker.Size = new System.Drawing.Size(540, 43);
+            this.startDatePicker.Size = new System.Drawing.Size(540, 30);
             this.startDatePicker.TabIndex = 3;
             // 
             // purposeLabel
             // 
             this.purposeLabel.AutoSize = true;
-            this.purposeLabel.Location = new System.Drawing.Point(54, 321);
+            this.purposeLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.purposeLabel.Location = new System.Drawing.Point(54, 335);
             this.purposeLabel.Name = "purposeLabel";
-            this.purposeLabel.Size = new System.Drawing.Size(113, 37);
+            this.purposeLabel.Size = new System.Drawing.Size(74, 23);
             this.purposeLabel.TabIndex = 10;
             this.purposeLabel.Text = "Purpose";
             // 
             // purposeTextBox
             // 
+            this.purposeTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.purposeTextBox.Location = new System.Drawing.Point(54, 361);
             this.purposeTextBox.Multiline = true;
             this.purposeTextBox.Name = "purposeTextBox";
@@ -163,14 +174,16 @@ namespace Growmity
             // activitiesLabel
             // 
             this.activitiesLabel.AutoSize = true;
-            this.activitiesLabel.Location = new System.Drawing.Point(636, 321);
+            this.activitiesLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.activitiesLabel.Location = new System.Drawing.Point(639, 335);
             this.activitiesLabel.Name = "activitiesLabel";
-            this.activitiesLabel.Size = new System.Drawing.Size(123, 37);
+            this.activitiesLabel.Size = new System.Drawing.Size(84, 23);
             this.activitiesLabel.TabIndex = 12;
             this.activitiesLabel.Text = "Activities";
             // 
             // activitiesTextBox
             // 
+            this.activitiesTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.activitiesTextBox.Location = new System.Drawing.Point(643, 361);
             this.activitiesTextBox.Multiline = true;
             this.activitiesTextBox.Name = "activitiesTextBox";
@@ -181,14 +194,16 @@ namespace Growmity
             // memberCapacityLabel
             // 
             this.memberCapacityLabel.AutoSize = true;
-            this.memberCapacityLabel.Location = new System.Drawing.Point(47, 454);
+            this.memberCapacityLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.memberCapacityLabel.Location = new System.Drawing.Point(50, 468);
             this.memberCapacityLabel.Name = "memberCapacityLabel";
-            this.memberCapacityLabel.Size = new System.Drawing.Size(241, 37);
+            this.memberCapacityLabel.Size = new System.Drawing.Size(163, 23);
             this.memberCapacityLabel.TabIndex = 14;
-            this.memberCapacityLabel.Text = "Expected members";
+            this.memberCapacityLabel.Text = "Expected Members";
             // 
             // memberCapacityNumericUpDown
             // 
+            this.memberCapacityNumericUpDown.BackColor = System.Drawing.SystemColors.MenuBar;
             this.memberCapacityNumericUpDown.Location = new System.Drawing.Point(54, 494);
             this.memberCapacityNumericUpDown.Maximum = new decimal(new int[] {
             100000,
@@ -201,7 +216,7 @@ namespace Growmity
             0,
             0});
             this.memberCapacityNumericUpDown.Name = "memberCapacityNumericUpDown";
-            this.memberCapacityNumericUpDown.Size = new System.Drawing.Size(540, 43);
+            this.memberCapacityNumericUpDown.Size = new System.Drawing.Size(540, 30);
             this.memberCapacityNumericUpDown.TabIndex = 6;
             this.memberCapacityNumericUpDown.Value = new decimal(new int[] {
             20,
@@ -212,42 +227,47 @@ namespace Growmity
             // fundingGoalLabel
             // 
             this.fundingGoalLabel.AutoSize = true;
-            this.fundingGoalLabel.Location = new System.Drawing.Point(636, 480);
+            this.fundingGoalLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.fundingGoalLabel.Location = new System.Drawing.Point(639, 516);
             this.fundingGoalLabel.Name = "fundingGoalLabel";
-            this.fundingGoalLabel.Size = new System.Drawing.Size(174, 37);
+            this.fundingGoalLabel.Size = new System.Drawing.Size(117, 23);
             this.fundingGoalLabel.TabIndex = 16;
-            this.fundingGoalLabel.Text = "Funding goal";
+            this.fundingGoalLabel.Text = "Funding Goal";
             // 
             // fundingGoalTextBox
             // 
-            this.fundingGoalTextBox.Location = new System.Drawing.Point(643, 520);
+            this.fundingGoalTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
+            this.fundingGoalTextBox.Location = new System.Drawing.Point(643, 542);
             this.fundingGoalTextBox.Name = "fundingGoalTextBox";
-            this.fundingGoalTextBox.Size = new System.Drawing.Size(540, 43);
+            this.fundingGoalTextBox.Size = new System.Drawing.Size(540, 30);
             this.fundingGoalTextBox.TabIndex = 7;
             // 
             // contactEmailLabel
             // 
             this.contactEmailLabel.AutoSize = true;
-            this.contactEmailLabel.Location = new System.Drawing.Point(47, 557);
+            this.contactEmailLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.contactEmailLabel.Location = new System.Drawing.Point(51, 571);
             this.contactEmailLabel.Name = "contactEmailLabel";
-            this.contactEmailLabel.Size = new System.Drawing.Size(181, 37);
+            this.contactEmailLabel.Size = new System.Drawing.Size(121, 23);
             this.contactEmailLabel.TabIndex = 18;
-            this.contactEmailLabel.Text = "Contact email";
+            this.contactEmailLabel.Text = "Contact Email";
             // 
             // contactEmailTextBox
             // 
+            this.contactEmailTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.contactEmailTextBox.Location = new System.Drawing.Point(54, 597);
             this.contactEmailTextBox.Name = "contactEmailTextBox";
-            this.contactEmailTextBox.Size = new System.Drawing.Size(540, 43);
+            this.contactEmailTextBox.Size = new System.Drawing.Size(540, 30);
             this.contactEmailTextBox.TabIndex = 8;
             // 
             // reviewNoteLabel
             // 
             this.reviewNoteLabel.AutoSize = true;
+            this.reviewNoteLabel.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.reviewNoteLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
-            this.reviewNoteLabel.Location = new System.Drawing.Point(47, 643);
+            this.reviewNoteLabel.Location = new System.Drawing.Point(54, 643);
             this.reviewNoteLabel.Name = "reviewNoteLabel";
-            this.reviewNoteLabel.Size = new System.Drawing.Size(929, 37);
+            this.reviewNoteLabel.Size = new System.Drawing.Size(633, 23);
             this.reviewNoteLabel.TabIndex = 20;
             this.reviewNoteLabel.Text = "Applications are subject to admin approval. Submitting is a visual demo only.";
             this.reviewNoteLabel.Click += new System.EventHandler(this.reviewNoteLabel_Click);
@@ -262,25 +282,28 @@ namespace Growmity
             this.submitApplicationButton.Name = "submitApplicationButton";
             this.submitApplicationButton.Size = new System.Drawing.Size(285, 44);
             this.submitApplicationButton.TabIndex = 9;
-            this.submitApplicationButton.Text = "Submit for admin review";
+            this.submitApplicationButton.Text = "Submit For Admin Review";
             this.submitApplicationButton.UseVisualStyleBackColor = false;
             this.submitApplicationButton.Click += new System.EventHandler(this.submitApplicationButton_Click);
             // 
             // backButton
             // 
+            this.backButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(65)))), ((int)(((byte)(105)))), ((int)(((byte)(78)))));
+            this.backButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.backButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
             this.backButton.Location = new System.Drawing.Point(1090, 38);
             this.backButton.Name = "backButton";
             this.backButton.Size = new System.Drawing.Size(115, 45);
             this.backButton.TabIndex = 10;
             this.backButton.Text = "Back";
-            this.backButton.UseVisualStyleBackColor = true;
+            this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // Form6
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(216)))), ((int)(((byte)(191)))), ((int)(((byte)(216)))));
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(186)))), ((int)(((byte)(237)))), ((int)(((byte)(145)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.submitApplicationButton);

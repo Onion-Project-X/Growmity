@@ -223,5 +223,10 @@ namespace Growmity
 
         private void BackButton_Click(object sender, EventArgs e) => Close();
         private void LogOutButton_Click(object sender, EventArgs e) => Close();
+
+        private void investmentsGrid_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

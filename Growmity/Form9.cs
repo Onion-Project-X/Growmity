@@ -92,5 +92,10 @@ namespace Growmity
         }
 
         private void BackButton_Click(object sender, EventArgs e) => Close();
+
+        private void submitInvestmentButton_Click_1(object sender, EventArgs e)
+        {
+
+        }
     }
 }
