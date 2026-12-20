@@ -130,11 +130,9 @@ namespace Growmity
         void StyleUI()
         {
             // card (semi-transparent over the illustration)
-            loginCard.BackColor = Color.FromArgb(225, 255, 255, 255);
+            loginCard.BackColor = Color.Transparent;
 
-            // thin gold line on top of the card
-            var accent = new Panel { Dock = DockStyle.Top, Height = 5, BackColor = Gold };
-            loginCard.Controls.Add(accent);
+            
 
             // role selector
             foreach (var rb in new[] { radioButton1, radioButton2, radioButton3 })

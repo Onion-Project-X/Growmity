@@ -46,7 +46,7 @@
             // 
             this.textBox1.Location = new System.Drawing.Point(536, 343);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(242, 30);
+            this.textBox1.Size = new System.Drawing.Size(242, 43);
             this.textBox1.TabIndex = 0;
             // 
             // label1
@@ -85,7 +85,7 @@
             // 
             this.textBox2.Location = new System.Drawing.Point(536, 402);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(242, 30);
+            this.textBox2.Size = new System.Drawing.Size(242, 43);
             this.textBox2.TabIndex = 9;
             this.textBox2.UseSystemPasswordChar = true;
             this.textBox2.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
@@ -138,7 +138,6 @@
             // radioButton3
             // 
             this.radioButton3.Appearance = System.Windows.Forms.Appearance.Button;
-            this.radioButton3.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.radioButton3.BackColor = System.Drawing.Color.Transparent;
             this.radioButton3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radioButton3.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
@@ -157,7 +156,7 @@
             this.checkBox1.BackColor = System.Drawing.Color.White;
             this.checkBox1.Location = new System.Drawing.Point(784, 405);
             this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(73, 27);
+            this.checkBox1.Size = new System.Drawing.Size(114, 41);
             this.checkBox1.TabIndex = 16;
             this.checkBox1.Text = "Show";
             this.checkBox1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -166,9 +165,10 @@
             // 
             // loginCard
             // 
-            this.loginCard.Location = new System.Drawing.Point(422, 248);
+            this.loginCard.BackColor = System.Drawing.Color.Transparent;
+            this.loginCard.Location = new System.Drawing.Point(422, 255);
             this.loginCard.Name = "loginCard";
-            this.loginCard.Size = new System.Drawing.Size(435, 340);
+            this.loginCard.Size = new System.Drawing.Size(435, 333);
             this.loginCard.TabIndex = 17;
             // 
             // Form1
