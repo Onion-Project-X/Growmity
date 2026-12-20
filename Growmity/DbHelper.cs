@@ -11,7 +11,7 @@ namespace Growmity
     internal class DbHelper
     {// Update Data Source if your SQL Server instance name is different
         private static readonly string ConnectionString =
-            @"Data Source=OPUROY-62500\SQLEXPRESS;Initial Catalog=GrowmityDB;Integrated Security=True;";
+            @"Data Source=LAPTOP-9JV30ET0\SQLEXPRESS;Initial Catalog=GrowmityDB;Integrated Security=True;";
 
         public static SqlConnection GetConnection()
         {
