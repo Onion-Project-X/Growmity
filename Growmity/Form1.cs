@@ -125,7 +125,6 @@ namespace Growmity
         }
         static readonly Color Maroon = Color.FromArgb(109, 31, 53);
         static readonly Color MaroonHover = Color.FromArgb(140, 40, 68);
-        static readonly Color Gold = Color.FromArgb(224, 165, 38);
 
         void StyleUI()
         {
