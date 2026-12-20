@@ -11,6 +11,7 @@ namespace Growmity
         public Form1()
         {
             InitializeComponent();
+           
             label1.BackColor = Color.Transparent;
             label2.BackColor = Color.Transparent;
             radioButton1.Checked = true;
@@ -69,21 +70,23 @@ namespace Growmity
                 Session.Email = row["Email"].ToString();
                 Session.Role = row["Role"].ToString();
 
-                if (role == "User")
-                {
-                    using (var userForm = new Form3()) userForm.ShowDialog(this);
-                }
-                else if (role == "Manager")
-                {
-                    using (var managerForm = new Form7()) managerForm.ShowDialog(this);
-                }
-                else if (role == "Admin")
-                {
-                    using (var adminForm = new Form13()) adminForm.ShowDialog(this);
-                }
+                Form next;
+                if (role == "User") next = new Form3();
+                else if (role == "Manager") next = new Form7();
+                else next = new Form13();
 
-                Session.Clear();
-                textBox2.Clear();
+                this.Hide();
+                try
+                {
+                    next.ShowDialog();
+                }
+                finally
+                {
+                    next.Dispose();
+                    Session.Clear();
+                    textBox2.Clear();
+                    this.Show();
+                }
             }
             catch (Exception ex)
             {
@@ -93,17 +96,29 @@ namespace Growmity
 
         private void SignUpButton_Click(object sender, EventArgs e)
         {
-            using (var signUpForm = new Form2())
-            {
-                signUpForm.ShowDialog(this);
-                this.Hide();
-                Form2 f2 = new Form2();
-                f2.Show();
-            }
+            this.Hide();
+            using (var signUpForm = new Form2()) signUpForm.ShowDialog();
+            this.Show();
 
         }
 
         private void Form1_Load_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void checkBox1_CheckedChanged(object sender, EventArgs e)
+        {
+            if (checkBox1.Checked) { textBox2.UseSystemPasswordChar = false; }
+            else { textBox2.UseSystemPasswordChar = true; }
+        }
+
+        private void radioButton1_CheckedChanged(object sender, EventArgs e)
         {
 
         }
