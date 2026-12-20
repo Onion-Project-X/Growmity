@@ -39,21 +39,22 @@
             this.radioButton2 = new System.Windows.Forms.RadioButton();
             this.radioButton3 = new System.Windows.Forms.RadioButton();
             this.checkBox1 = new System.Windows.Forms.CheckBox();
+            this.loginCard = new System.Windows.Forms.Panel();
             this.SuspendLayout();
             // 
             // textBox1
             // 
-            this.textBox1.Location = new System.Drawing.Point(531, 343);
+            this.textBox1.Location = new System.Drawing.Point(536, 343);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(247, 30);
+            this.textBox1.Size = new System.Drawing.Size(242, 30);
             this.textBox1.TabIndex = 0;
             // 
             // label1
             // 
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(400, 338);
+            this.label1.Location = new System.Drawing.Point(425, 338);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(110, 41);
+            this.label1.Size = new System.Drawing.Size(85, 41);
             this.label1.TabIndex = 2;
             this.label1.Text = "ID:";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -61,9 +62,9 @@
             // label2
             // 
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(374, 397);
+            this.label2.Location = new System.Drawing.Point(425, 397);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(151, 40);
+            this.label2.Size = new System.Drawing.Size(100, 40);
             this.label2.TabIndex = 3;
             this.label2.Text = "Password:";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -72,9 +73,9 @@
             // button4
             // 
             this.button4.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.button4.Location = new System.Drawing.Point(531, 485);
+            this.button4.Location = new System.Drawing.Point(536, 485);
             this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(115, 48);
+            this.button4.Size = new System.Drawing.Size(110, 48);
             this.button4.TabIndex = 7;
             this.button4.Text = "Sign in";
             this.button4.UseVisualStyleBackColor = true;
@@ -82,9 +83,9 @@
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(531, 402);
+            this.textBox2.Location = new System.Drawing.Point(536, 402);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(247, 30);
+            this.textBox2.Size = new System.Drawing.Size(242, 30);
             this.textBox2.TabIndex = 9;
             this.textBox2.UseSystemPasswordChar = true;
             this.textBox2.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
@@ -92,9 +93,9 @@
             // button5
             // 
             this.button5.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.button5.Location = new System.Drawing.Point(663, 485);
+            this.button5.Location = new System.Drawing.Point(668, 485);
             this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(115, 48);
+            this.button5.Size = new System.Drawing.Size(110, 48);
             this.button5.TabIndex = 12;
             this.button5.Text = "Sign up";
             this.button5.UseVisualStyleBackColor = true;
@@ -107,9 +108,9 @@
             this.radioButton1.CheckAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.radioButton1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radioButton1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.radioButton1.Location = new System.Drawing.Point(403, 268);
+            this.radioButton1.Location = new System.Drawing.Point(422, 268);
             this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(151, 45);
+            this.radioButton1.Size = new System.Drawing.Size(132, 45);
             this.radioButton1.TabIndex = 13;
             this.radioButton1.TabStop = true;
             this.radioButton1.Text = "User";
@@ -124,9 +125,9 @@
             this.radioButton2.CheckAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.radioButton2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radioButton2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.radioButton2.Location = new System.Drawing.Point(565, 268);
+            this.radioButton2.Location = new System.Drawing.Point(570, 268);
             this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(151, 45);
+            this.radioButton2.Size = new System.Drawing.Size(146, 45);
             this.radioButton2.TabIndex = 14;
             this.radioButton2.TabStop = true;
             this.radioButton2.Text = "Manager";
@@ -140,9 +141,9 @@
             this.radioButton3.BackColor = System.Drawing.Color.Transparent;
             this.radioButton3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radioButton3.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.radioButton3.Location = new System.Drawing.Point(722, 268);
+            this.radioButton3.Location = new System.Drawing.Point(727, 268);
             this.radioButton3.Name = "radioButton3";
-            this.radioButton3.Size = new System.Drawing.Size(151, 45);
+            this.radioButton3.Size = new System.Drawing.Size(127, 45);
             this.radioButton3.TabIndex = 15;
             this.radioButton3.TabStop = true;
             this.radioButton3.Text = "Admin";
@@ -152,7 +153,7 @@
             // checkBox1
             // 
             this.checkBox1.AutoSize = true;
-            this.checkBox1.BackColor = System.Drawing.Color.Transparent;
+            this.checkBox1.BackColor = System.Drawing.Color.White;
             this.checkBox1.Location = new System.Drawing.Point(784, 405);
             this.checkBox1.Name = "checkBox1";
             this.checkBox1.Size = new System.Drawing.Size(73, 27);
@@ -161,6 +162,13 @@
             this.checkBox1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.checkBox1.UseVisualStyleBackColor = false;
             this.checkBox1.CheckedChanged += new System.EventHandler(this.checkBox1_CheckedChanged);
+            // 
+            // loginCard
+            // 
+            this.loginCard.Location = new System.Drawing.Point(422, 248);
+            this.loginCard.Name = "loginCard";
+            this.loginCard.Size = new System.Drawing.Size(435, 340);
+            this.loginCard.TabIndex = 17;
             // 
             // Form1
             // 
@@ -179,6 +187,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.loginCard);
             this.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Form1";
@@ -201,6 +210,7 @@
         private System.Windows.Forms.RadioButton radioButton2;
         private System.Windows.Forms.RadioButton radioButton3;
         private System.Windows.Forms.CheckBox checkBox1;
+        private System.Windows.Forms.Panel loginCard;
     }
 }
 
