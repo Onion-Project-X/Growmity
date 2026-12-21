@@ -17,6 +17,7 @@ namespace Growmity
 
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.titleLabel = new System.Windows.Forms.Label();
             this.descriptionLabel = new System.Windows.Forms.Label();
             this.backButton = new System.Windows.Forms.Button();
@@ -37,7 +38,7 @@ namespace Growmity
             this.titleLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(54)))), ((int)(((byte)(43)))), ((int)(((byte)(62)))));
             this.titleLabel.Location = new System.Drawing.Point(27, 38);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(358, 54);
+            this.titleLabel.Size = new System.Drawing.Size(575, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Join a community";
             // 
@@ -48,7 +49,7 @@ namespace Growmity
             this.descriptionLabel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(83)))), ((int)(((byte)(73)))), ((int)(((byte)(89)))));
             this.descriptionLabel.Location = new System.Drawing.Point(35, 131);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(528, 23);
+            this.descriptionLabel.Size = new System.Drawing.Size(822, 37);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Available communities and their investment details will appear here.";
             // 
@@ -71,6 +72,16 @@ namespace Growmity
             this.communitiesDataGridView.AllowUserToResizeRows = false;
             this.communitiesDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.communitiesDataGridView.BackgroundColor = System.Drawing.Color.White;
+            this.communitiesDataGridView.DefaultCellStyle.ForeColor = System.Drawing.Color.Black;
+            this.communitiesDataGridView.DefaultCellStyle.SelectionForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 10F);
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.communitiesDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.communitiesDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.communitiesDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.communityColumn,
@@ -78,6 +89,7 @@ namespace Growmity
             this.currentInvestmentColumn,
             this.profitColumn,
             this.membershipColumn});
+            this.communitiesDataGridView.EnableHeadersVisualStyles = false;
             this.communitiesDataGridView.Location = new System.Drawing.Point(42, 186);
             this.communitiesDataGridView.MultiSelect = false;
             this.communitiesDataGridView.Name = "communitiesDataGridView";
@@ -139,7 +151,7 @@ namespace Growmity
             // 
             // Form5
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(186)))), ((int)(((byte)(237)))), ((int)(((byte)(145)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
