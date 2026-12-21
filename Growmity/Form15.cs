@@ -7,14 +7,12 @@ namespace Growmity
 {
     public partial class Form15 : Form
     {
-        // Initializes the memberships screen and registers its load handler.
         public Form15()
         {
             InitializeComponent();
             Load += Form15_Load;
         }
 
-        // Loads the signed-in user's community memberships and their current status.
         private void Form15_Load(object sender, EventArgs e)
         {
             try
@@ -25,6 +23,7 @@ namespace Growmity
                     INNER JOIN Communities c ON cm.CommunityId = c.CommunityId
                     WHERE cm.UserId = @UserId";
 
+                // Read the user's saved community memberships and membership statuses.
                 DataTable dt = DbHelper.ExecuteQuery(query, new SqlParameter("@UserId", Session.UserId));
                 membershipsGrid.Rows.Clear();
 
@@ -44,7 +43,6 @@ namespace Growmity
             }
         }
 
-        // Opens the investment editor for the selected membership and reloads the grid.
         private void AddInvestmentButton_Click(object sender, EventArgs e)
         {
             if (membershipsGrid.CurrentRow == null || membershipsGrid.CurrentRow.IsNewRow)
@@ -69,7 +67,6 @@ namespace Growmity
             Form15_Load(this, EventArgs.Empty);
         }
 
-        // Closes the membership list and returns to the previous screen.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }

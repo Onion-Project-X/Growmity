@@ -7,7 +7,6 @@ namespace Growmity
 {
     public partial class Form5 : Form
     {
-        // Initializes the community discovery screen and wires up its actions.
         public Form5()
         {
             InitializeComponent();
@@ -15,10 +14,8 @@ namespace Growmity
             joinCommunityButton.Click += JoinCommunityButton_Click;
         }
 
-        // Loads community choices as soon as the screen opens.
         private void Form5_Load(object sender, EventArgs e) => LoadCommunities();
 
-        // Shows active communities and whether the signed-in user joined or has a pending request.
         private void LoadCommunities()
         {
             try
@@ -33,6 +30,7 @@ namespace Growmity
                     FROM Communities c
                     WHERE c.Status = 'Active'";
 
+                // Fetch active communities and the user's current membership or request status.
                 DataTable dt = DbHelper.ExecuteQuery(query, new SqlParameter("@UserId", Session.UserId));
                 communitiesDataGridView.Rows.Clear();
 
@@ -54,7 +52,6 @@ namespace Growmity
             }
         }
 
-        // Submits a join request only when an open community is selected.
         private void JoinCommunityButton_Click(object sender, EventArgs e)
         {
             if (communitiesDataGridView.SelectedRows.Count == 0)
@@ -79,6 +76,7 @@ namespace Growmity
                     INSERT INTO JoinRequests (CommunityId, ApplicantUserId, Reason, Status)
                     VALUES (@CommunityId, @UserId, 'Requested via Join Community screen', 'Pending')";
 
+                // Store a pending join request for the selected community and signed-in user.
                 DbHelper.ExecuteNonQuery(query,
                     new SqlParameter("@CommunityId", communityId),
                     new SqlParameter("@UserId", Session.UserId));
@@ -92,7 +90,6 @@ namespace Growmity
             }
         }
 
-        // Closes community discovery and returns to the previous screen.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }

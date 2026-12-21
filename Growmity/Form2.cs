@@ -6,20 +6,16 @@ namespace Growmity
 {
     public partial class Form2 : Form
     {
-        // Builds the registration form and connects its submit button to account creation.
         public Form2()
         {
             InitializeComponent();
             signUpButton.Click += SignUpButton_Click;
         }
 
-        // Reserved designer handler for the email label.
         private void emailLabel_Click(object sender, EventArgs e) { }
 
-        // Validates registration details and inserts a new user account into the database.
         private void SignUpButton_Click(object sender, EventArgs e)
         {
-            // Read the entered identity, contact, and password values from the form.
             string fullName = fullNameTextBox.Text.Trim();
             string email = emailTextBox.Text.Trim();
             DateTime dob = dateOfBirthPicker.Value.Date;
@@ -41,7 +37,7 @@ namespace Growmity
 
             try
             {
-                // Create new registrations as regular users with an initial zero wallet balance.
+                // Store the registration details as a new user and initialize the wallet balance to zero.
                 string query = @"
                     INSERT INTO Users (FullName, Email, DateOfBirth, Address, PasswordHash, Role, WalletBalance)
                     VALUES (@FullName, @Email, @DOB, @Address, @Password, 'User', 0.00)";
@@ -66,7 +62,6 @@ namespace Growmity
             }
         }
 
-        // Closes registration without creating an account.
         private void button1_Click(object sender, EventArgs e)
         {
             this.Close();

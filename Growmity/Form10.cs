@@ -9,7 +9,6 @@ namespace Growmity
     {
         private DataTable _communitiesTable;
 
-        // Initializes the join-application form and connects community selection events.
         public Form10()
         {
             InitializeComponent();
@@ -18,7 +17,6 @@ namespace Growmity
             submitApplicationButton.Click += SubmitApplicationButton_Click;
         }
 
-        // Loads active communities and makes the displayed manager name read-only.
         private void Form10_Load(object sender, EventArgs e)
         {
             try
@@ -29,6 +27,7 @@ namespace Growmity
                     LEFT JOIN Users u ON c.ManagerId = u.UserId
                     WHERE c.Status = 'Active'";
 
+                // Load active communities and manager names from the database for the selection list.
                 _communitiesTable = DbHelper.ExecuteQuery(query);
                 communityComboBox.DataSource = _communitiesTable;
                 communityComboBox.DisplayMember = "CommunityName";
@@ -43,10 +42,8 @@ namespace Growmity
             }
         }
 
-        // Updates the manager display whenever a different community is selected.
         private void CommunityComboBox_SelectedIndexChanged(object sender, EventArgs e) => UpdateManagerField();
 
-        // Copies the selected community's manager name into the read-only field.
         private void UpdateManagerField()
         {
             if (communityComboBox.SelectedItem is DataRowView drv)
@@ -55,7 +52,6 @@ namespace Growmity
             }
         }
 
-        // Validates and stores a pending join request for the selected community.
         private void SubmitApplicationButton_Click(object sender, EventArgs e)
         {
             if (communityComboBox.SelectedValue == null)
@@ -80,6 +76,7 @@ namespace Growmity
                     INSERT INTO JoinRequests (CommunityId, ApplicantUserId, Reason, Experience, Status)
                     VALUES (@CommunityId, @UserId, @Reason, @Experience, 'Pending')";
 
+                // Store this user's reason and experience as a pending request to join the selected community.
                 DbHelper.ExecuteNonQuery(query,
                     new SqlParameter("@CommunityId", communityId),
                     new SqlParameter("@UserId", Session.UserId),
@@ -95,7 +92,6 @@ namespace Growmity
             }
         }
 
-        // Closes the join-application form without submitting a request.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }

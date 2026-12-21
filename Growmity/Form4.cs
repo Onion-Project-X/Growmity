@@ -7,14 +7,12 @@ namespace Growmity
 {
     public partial class Form4 : Form
     {
-        // Initializes the joined-communities screen and registers its load handler.
         public Form4()
         {
             InitializeComponent();
             Load += Form4_Load;
         }
 
-        // Loads the user's communities with their investment and profit totals into the grid.
         private void Form4_Load(object sender, EventArgs e)
         {
             try
@@ -30,6 +28,7 @@ namespace Growmity
                     WHERE cm.UserId = @UserId
                     GROUP BY c.CommunityId, c.CommunityName";
 
+                // Load the signed-in user's communities and their stored investment and profit totals.
                 DataTable dt = DbHelper.ExecuteQuery(query, new SqlParameter("@UserId", Session.UserId));
                 communitiesDataGridView.Rows.Clear();
 
@@ -48,7 +47,6 @@ namespace Growmity
             }
         }
 
-        // Opens the investment editor for the selected community and reloads the grid afterward.
         private void AddInvestmentButton_Click(object sender, EventArgs e)
         {
             if (communitiesDataGridView.CurrentRow == null || communitiesDataGridView.CurrentRow.IsNewRow)
@@ -73,7 +71,6 @@ namespace Growmity
             Form4_Load(this, EventArgs.Empty);
         }
 
-        // Closes the community list and returns to the previous screen.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }

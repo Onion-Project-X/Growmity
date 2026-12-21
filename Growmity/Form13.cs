@@ -7,7 +7,6 @@ namespace Growmity
 {
     public partial class Form13 : Form
     {
-        // Initializes the administrator dashboard and wires up management actions.
         public Form13()
         {
             InitializeComponent();
@@ -20,10 +19,8 @@ namespace Growmity
             reviewInvestmentButton.Click += ReviewInvestmentButton_Click;
         }
 
-        // Loads current database data for all administrator dashboard tabs.
         private void Form13_Load(object sender, EventArgs e) => RefreshAllTabs();
 
-        // Refreshes communities, applications, accounts, and investment grids together.
         private void RefreshAllTabs()
         {
             LoadCommunitiesTab();
@@ -32,7 +29,6 @@ namespace Growmity
             LoadInvestmentsTab();
         }
 
-        // Loads communities with manager, category, member count, and status details.
         private void LoadCommunitiesTab()
         {
             string query = @"
@@ -43,6 +39,7 @@ namespace Growmity
                 LEFT JOIN CommunityMembers cm ON c.CommunityId = cm.CommunityId
                 GROUP BY c.CommunityId, c.CommunityName, u.FullName, c.Category, c.Status";
 
+            // Load community, manager, category, membership count, and status data for the admin grid.
             DataTable dt = DbHelper.ExecuteQuery(query);
             communitiesGrid.Rows.Clear();
             foreach (DataRow r in dt.Rows)
@@ -53,7 +50,6 @@ namespace Growmity
             }
         }
 
-        // Loads community applications and retains their full records for review actions.
         private void LoadApplicationsTab()
         {
             string query = @"
@@ -63,6 +59,7 @@ namespace Growmity
                 INNER JOIN Users u ON a.ApplicantUserId = u.UserId
                 ORDER BY a.ApplicationDate DESC";
 
+            // Load application records and keep each full row attached for later review decisions.
             DataTable dt = DbHelper.ExecuteQuery(query);
             applicationsGrid.Rows.Clear();
             foreach (DataRow r in dt.Rows)
@@ -74,9 +71,9 @@ namespace Growmity
             }
         }
 
-        // Loads all user accounts and their role and account status.
         private void LoadMembersTab()
         {
+            // Load account identity, role, and status data for administrator account management.
             DataTable dt = DbHelper.ExecuteQuery("SELECT UserId, FullName, Email, Role, Status FROM Users");
             membersGrid.Rows.Clear();
             foreach (DataRow r in dt.Rows)
@@ -86,7 +83,6 @@ namespace Growmity
             }
         }
 
-        // Loads investment records with community, manager, amount, profit, and status.
         private void LoadInvestmentsTab()
         {
             string query = @"
@@ -97,6 +93,7 @@ namespace Growmity
                 LEFT JOIN Users m ON c.ManagerId = m.UserId
                 ORDER BY i.InvestedAt DESC";
 
+            // Load stored investment amounts, profit, and review status for the admin grid.
             DataTable dt = DbHelper.ExecuteQuery(query);
             investmentsGrid.Rows.Clear();
             foreach (DataRow r in dt.Rows)
@@ -110,7 +107,6 @@ namespace Growmity
             }
         }
 
-        // Toggles the selected community between active and inactive states.
         private void editCommunityButton_Click(object sender, EventArgs e)
         {
             if (communitiesGrid.SelectedRows.Count == 0) return;
@@ -118,23 +114,23 @@ namespace Growmity
             string current = communitiesGrid.SelectedRows[0].Cells["communityStatusColumn"].Value.ToString();
             string next = current == "Active" ? "Inactive" : "Active";
 
+            // Save the selected community's new active or inactive status.
             DbHelper.ExecuteNonQuery("UPDATE Communities SET Status = @Status WHERE CommunityId = @Id",
                 new SqlParameter("@Status", next), new SqlParameter("@Id", id));
             RefreshAllTabs();
         }
 
-        // Confirms and deletes the selected community, then refreshes administrator data.
         private void DeleteCommunityButton_Click(object sender, EventArgs e)
         {
             if (communitiesGrid.SelectedRows.Count == 0) return;
             if (MessageBox.Show("Delete this community?", "Confirm", MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
 
             int id = (int)communitiesGrid.SelectedRows[0].Tag;
+            // Delete the selected community record after administrator confirmation.
             DbHelper.ExecuteNonQuery("DELETE FROM Communities WHERE CommunityId = @Id", new SqlParameter("@Id", id));
             RefreshAllTabs();
         }
 
-        // Displays the selected community application's details for administrator review.
         private void ReviewApplicationButton_Click(object sender, EventArgs e)
         {
             if (applicationsGrid.SelectedRows.Count == 0) return;
@@ -144,7 +140,6 @@ namespace Growmity
                 "Application Details", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        // Creates an approved community, assigns its applicant as manager, and updates application status.
         private void ApproveApplicationButton_Click(object sender, EventArgs e)
         {
             if (applicationsGrid.SelectedRows.Count == 0) return;
@@ -164,6 +159,7 @@ namespace Growmity
             DataRow app = fullApp.Rows[0];
             int applicantId = Convert.ToInt32(app["ApplicantUserId"]);
 
+            // Store the approved application as a new community and retrieve its generated ID.
             object newCommIdObj = DbHelper.ExecuteScalar(@"
                 INSERT INTO Communities (CommunityName, Category, Location, StartDate, Purpose, Activities, ExpectedMembers, FundingGoal, ManagerId, Status)
                 OUTPUT INSERTED.CommunityId
@@ -180,6 +176,7 @@ namespace Growmity
 
             int newCommId = Convert.ToInt32(newCommIdObj);
 
+            // Register the applicant as community manager, update their role, and mark the application approved.
             DbHelper.ExecuteNonQuery(
                 "INSERT INTO CommunityMembers (CommunityId, UserId, MemberRole, Status) VALUES (@CommId, @UserId, 'Manager', 'Active')",
                 new SqlParameter("@CommId", newCommId), new SqlParameter("@UserId", applicantId));
@@ -196,20 +193,19 @@ namespace Growmity
             RefreshAllTabs();
         }
 
-        // Marks the selected community application rejected and refreshes the grids.
         private void RejectApplicationButton_Click(object sender, EventArgs e)
         {
             if (applicationsGrid.SelectedRows.Count == 0) return;
             DataRow r = (DataRow)applicationsGrid.SelectedRows[0].Tag;
             int appId = Convert.ToInt32(r["ApplicationId"]);
 
+            // Store the administrator's rejection decision on the application record.
             DbHelper.ExecuteNonQuery(
                 "UPDATE CommunityApplications SET Status = 'Rejected' WHERE ApplicationId = @Id",
                 new SqlParameter("@Id", appId));
             RefreshAllTabs();
         }
 
-        // Toggles the selected account between active and suspended states.
         private void ManageMemberButton_Click(object sender, EventArgs e)
         {
             if (membersGrid.SelectedRows.Count == 0) return;
@@ -217,17 +213,18 @@ namespace Growmity
             string current = membersGrid.SelectedRows[0].Cells["memberStatusColumn"].Value.ToString();
             string next = current == "Active" ? "Suspended" : "Active";
 
+            // Save the selected account's new active or suspended status.
             DbHelper.ExecuteNonQuery("UPDATE Users SET Status = @Status WHERE UserId = @Id",
                 new SqlParameter("@Status", next), new SqlParameter("@Id", userId));
             RefreshAllTabs();
         }
 
-        // Marks the selected investment as reviewed and reloads the administrator data.
         private void ReviewInvestmentButton_Click(object sender, EventArgs e)
         {
             if (investmentsGrid.SelectedRows.Count == 0) return;
             int invId = (int)investmentsGrid.SelectedRows[0].Tag;
 
+            // Persist the administrator's review status on the selected investment record.
             DbHelper.ExecuteNonQuery(
                 "UPDATE Investments SET Status = 'Reviewed' WHERE InvestmentId = @Id",
                 new SqlParameter("@Id", invId));
@@ -235,13 +232,10 @@ namespace Growmity
             RefreshAllTabs();
         }
 
-        // Closes the administrator dashboard and returns to the previous form.
         private void BackButton_Click(object sender, EventArgs e) => Close();
 
-        // Logs out by closing the administrator dashboard.
         private void LogOutButton_Click(object sender, EventArgs e) => Close();
 
-        // Reserved designer handler; grid actions are handled by the dashboard buttons.
         private void investmentsGrid_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 

@@ -14,13 +14,11 @@ namespace Growmity
     {
         private readonly int communityId;
 
-        // Creates an unassociated investment form for designer compatibility.
         public Form16()
             : this(0, string.Empty)
         {
         }
 
-        // Initializes the investment form for the selected community.
         public Form16(int selectedCommunityId, string communityName)
         {
             InitializeComponent();
@@ -30,7 +28,6 @@ namespace Growmity
             button2.Click += RemoveInvestmentButton_Click;
         }
 
-        // Validates and transactionally moves wallet funds into an active community investment.
         private void AddInvestmentButton_Click(object sender, System.EventArgs e)
         {
             if (!TryReadAmount(textBox1.Text, out decimal amount))
@@ -48,7 +45,7 @@ namespace Growmity
                 return;
             }
 
-            // Keep membership validation, wallet debit, investment insert, and community total atomic.
+            // Save the wallet debit, investment record, and community total together in one transaction.
             try
             {
                 using (var connection = DbHelper.GetConnection())
@@ -109,7 +106,6 @@ namespace Growmity
             }
         }
 
-        // Validates and transactionally withdraws invested principal back to the user's wallet.
         private void RemoveInvestmentButton_Click(object sender, System.EventArgs e)
         {
             if (!TryReadAmount(textBox2.Text, out decimal amount))
@@ -129,7 +125,7 @@ namespace Growmity
 
             try
             {
-                // Lock and reduce active investment records before crediting the wallet and community total.
+                // Reduce the stored active investment amounts, then return principal to the wallet and community total.
                 using (var connection = DbHelper.GetConnection())
                 {
                     connection.Open();
@@ -235,9 +231,9 @@ namespace Growmity
             }
         }
 
-        // Verifies within the transaction that the user manages or actively belongs to this active community.
         private void EnsureActiveMembership(System.Data.SqlClient.SqlConnection connection, System.Data.SqlClient.SqlTransaction transaction)
         {
+            // Confirm database membership or management access before changing investment records.
             using (var command = new System.Data.SqlClient.SqlCommand(
                 @"SELECT COUNT(1)
                   FROM Communities c WITH (UPDLOCK, HOLDLOCK)
@@ -257,15 +253,14 @@ namespace Growmity
             }
         }
 
-        // Parses a positive amount using the current culture and permits at most two decimal places.
         private static bool TryReadAmount(string text, out decimal amount)
         {
+            // Accept only positive amounts with precision supported by the investment tables.
             return decimal.TryParse(text, System.Globalization.NumberStyles.Number, System.Globalization.CultureInfo.CurrentCulture, out amount)
                 && amount > 0m
                 && decimal.Round(amount, 2) == amount;
         }
 
-        // Closes the investment editor without saving additional changes.
         private void BackButton_Click(object sender, System.EventArgs e)
         {
             Close();
