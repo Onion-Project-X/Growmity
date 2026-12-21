@@ -49,10 +49,9 @@ namespace Growmity
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(144, 128);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(635, 23);
+            this.descriptionLabel.Size = new System.Drawing.Size(471, 23);
             this.descriptionLabel.TabIndex = 1;
-            this.descriptionLabel.Text = "Review the request details below before choosing an action. No data is submitted." +
-    "";
+            this.descriptionLabel.Text = "Review the request details below before choosing an action. ";
             // 
             // applicantLabel
             // 

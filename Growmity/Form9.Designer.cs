@@ -45,9 +45,9 @@ namespace Growmity
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(138, 116);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(585, 23);
+            this.descriptionLabel.Size = new System.Drawing.Size(428, 23);
             this.descriptionLabel.TabIndex = 1;
-            this.descriptionLabel.Text = "Choose a community and enter the investment details. This form is UI-only.";
+            this.descriptionLabel.Text = "Choose a community and enter the investment details.";
             // 
             // communityLabel
             // 

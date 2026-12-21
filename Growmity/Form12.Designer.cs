@@ -44,7 +44,7 @@ namespace Growmity
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
-            this.descriptionLabel.Location = new System.Drawing.Point(148, 116);
+            this.descriptionLabel.Location = new System.Drawing.Point(148, 108);
             this.descriptionLabel.Name = "descriptionLabel";
             this.descriptionLabel.Size = new System.Drawing.Size(479, 23);
             this.descriptionLabel.TabIndex = 1;

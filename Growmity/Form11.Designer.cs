@@ -35,16 +35,16 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(140, 30);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(540, 86);
+            this.titleLabel.Size = new System.Drawing.Size(339, 54);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Approve request";
             // 
             // descriptionLabel
             // 
             this.descriptionLabel.AutoSize = true;
-            this.descriptionLabel.Location = new System.Drawing.Point(148, 116);
+            this.descriptionLabel.Location = new System.Drawing.Point(145, 101);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(813, 37);
+            this.descriptionLabel.Size = new System.Drawing.Size(520, 23);
             this.descriptionLabel.TabIndex = 1;
             this.descriptionLabel.Text = "Review the request details before approving. No data will be saved.";
             // 
@@ -53,7 +53,7 @@ namespace Growmity
             this.applicantLabel.AutoSize = true;
             this.applicantLabel.Location = new System.Drawing.Point(145, 155);
             this.applicantLabel.Name = "applicantLabel";
-            this.applicantLabel.Size = new System.Drawing.Size(130, 37);
+            this.applicantLabel.Size = new System.Drawing.Size(82, 23);
             this.applicantLabel.TabIndex = 2;
             this.applicantLabel.Text = "Applicant";
             // 
@@ -62,7 +62,7 @@ namespace Growmity
             this.applicantValueLabel.AutoSize = true;
             this.applicantValueLabel.Location = new System.Drawing.Point(330, 155);
             this.applicantValueLabel.Name = "applicantValueLabel";
-            this.applicantValueLabel.Size = new System.Drawing.Size(166, 37);
+            this.applicantValueLabel.Size = new System.Drawing.Size(106, 23);
             this.applicantValueLabel.TabIndex = 3;
             this.applicantValueLabel.Text = "Not selected";
             // 
@@ -71,7 +71,7 @@ namespace Growmity
             this.communityLabel.AutoSize = true;
             this.communityLabel.Location = new System.Drawing.Point(145, 206);
             this.communityLabel.Name = "communityLabel";
-            this.communityLabel.Size = new System.Drawing.Size(155, 37);
+            this.communityLabel.Size = new System.Drawing.Size(99, 23);
             this.communityLabel.TabIndex = 4;
             this.communityLabel.Text = "Community";
             // 
@@ -80,7 +80,7 @@ namespace Growmity
             this.communityValueLabel.AutoSize = true;
             this.communityValueLabel.Location = new System.Drawing.Point(330, 206);
             this.communityValueLabel.Name = "communityValueLabel";
-            this.communityValueLabel.Size = new System.Drawing.Size(166, 37);
+            this.communityValueLabel.Size = new System.Drawing.Size(106, 23);
             this.communityValueLabel.TabIndex = 5;
             this.communityValueLabel.Text = "Not selected";
             // 
@@ -89,7 +89,7 @@ namespace Growmity
             this.reviewNotesLabel.AutoSize = true;
             this.reviewNotesLabel.Location = new System.Drawing.Point(138, 258);
             this.reviewNotesLabel.Name = "reviewNotesLabel";
-            this.reviewNotesLabel.Size = new System.Drawing.Size(172, 37);
+            this.reviewNotesLabel.Size = new System.Drawing.Size(109, 23);
             this.reviewNotesLabel.TabIndex = 6;
             this.reviewNotesLabel.Text = "Review notes";
             // 
@@ -131,7 +131,7 @@ namespace Growmity
             // 
             // Form11
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);

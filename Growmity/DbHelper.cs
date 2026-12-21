@@ -13,7 +13,7 @@ namespace Growmity
     {
         // Update the server name here if the local SQL Server instance changes.
         private static readonly string ConnectionString =
-            @"Data Source=LAPTOP-9JV30ET0\SQLEXPRESS;Initial Catalog=GrowmityDB;Integrated Security=True;";
+            @"Data Source=OPUROY-62500\SQLEXPRESS;Initial Catalog=GrowmityDB;Integrated Security=True;";
 
         // Creates a new connection using the configured database connection string.
         public static SqlConnection GetConnection()

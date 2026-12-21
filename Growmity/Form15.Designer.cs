@@ -43,9 +43,9 @@ namespace Growmity
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(88, 121);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(324, 23);
+            this.descriptionLabel.Size = new System.Drawing.Size(202, 23);
             this.descriptionLabel.TabIndex = 1;
-            this.descriptionLabel.Text = "Your membership details. Data is UI-only.";
+            this.descriptionLabel.Text = "Your membership details.";
             // 
             // membershipsGrid
             // 
@@ -73,7 +73,9 @@ namespace Growmity
             // communityIdColumn
             // 
             this.communityIdColumn.HeaderText = "CommunityId";
+            this.communityIdColumn.MinimumWidth = 6;
             this.communityIdColumn.Name = "communityIdColumn";
+            this.communityIdColumn.ReadOnly = true;
             this.communityIdColumn.Visible = false;
             // 
             // communityColumn
@@ -119,7 +121,7 @@ namespace Growmity
             // 
             // addInvestmentButton
             // 
-            this.addInvestmentButton.BackColor = System.Drawing.Color.FromArgb(23, 59, 103);
+            this.addInvestmentButton.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(59)))), ((int)(((byte)(103)))));
             this.addInvestmentButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.addInvestmentButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.addInvestmentButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
