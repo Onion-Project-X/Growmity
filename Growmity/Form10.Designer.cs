@@ -37,7 +37,7 @@ namespace Growmity
             this.titleLabel.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold);
             this.titleLabel.Location = new System.Drawing.Point(140, 30);
             this.titleLabel.Name = "titleLabel";
-            this.titleLabel.Size = new System.Drawing.Size(524, 54);
+            this.titleLabel.Size = new System.Drawing.Size(841, 86);
             this.titleLabel.TabIndex = 0;
             this.titleLabel.Text = "Apply to join a community";
             // 
@@ -46,16 +46,16 @@ namespace Growmity
             this.descriptionLabel.AutoSize = true;
             this.descriptionLabel.Location = new System.Drawing.Point(148, 116);
             this.descriptionLabel.Name = "descriptionLabel";
-            this.descriptionLabel.Size = new System.Drawing.Size(592, 23);
+            this.descriptionLabel.Size = new System.Drawing.Size(821, 37);
             this.descriptionLabel.TabIndex = 1;
-            this.descriptionLabel.Text = "Choose a community and provide details for the manager to review. UI only.";
+            this.descriptionLabel.Text = "Choose a community and provide details for the manager to review.";
             // 
             // communityLabel
             // 
             this.communityLabel.AutoSize = true;
             this.communityLabel.Location = new System.Drawing.Point(145, 139);
             this.communityLabel.Name = "communityLabel";
-            this.communityLabel.Size = new System.Drawing.Size(99, 23);
+            this.communityLabel.Size = new System.Drawing.Size(155, 37);
             this.communityLabel.TabIndex = 2;
             this.communityLabel.Text = "Community";
             // 
@@ -66,7 +66,7 @@ namespace Growmity
             this.communityComboBox.FormattingEnabled = true;
             this.communityComboBox.Location = new System.Drawing.Point(145, 179);
             this.communityComboBox.Name = "communityComboBox";
-            this.communityComboBox.Size = new System.Drawing.Size(990, 31);
+            this.communityComboBox.Size = new System.Drawing.Size(990, 45);
             this.communityComboBox.TabIndex = 0;
             // 
             // managerLabel
@@ -74,7 +74,7 @@ namespace Growmity
             this.managerLabel.AutoSize = true;
             this.managerLabel.Location = new System.Drawing.Point(145, 217);
             this.managerLabel.Name = "managerLabel";
-            this.managerLabel.Size = new System.Drawing.Size(78, 23);
+            this.managerLabel.Size = new System.Drawing.Size(123, 37);
             this.managerLabel.TabIndex = 4;
             this.managerLabel.Text = "Manager";
             // 
@@ -83,7 +83,7 @@ namespace Growmity
             this.managerTextBox.BackColor = System.Drawing.SystemColors.MenuBar;
             this.managerTextBox.Location = new System.Drawing.Point(145, 257);
             this.managerTextBox.Name = "managerTextBox";
-            this.managerTextBox.Size = new System.Drawing.Size(990, 30);
+            this.managerTextBox.Size = new System.Drawing.Size(990, 43);
             this.managerTextBox.TabIndex = 1;
             // 
             // reasonLabel
@@ -91,7 +91,7 @@ namespace Growmity
             this.reasonLabel.AutoSize = true;
             this.reasonLabel.Location = new System.Drawing.Point(145, 293);
             this.reasonLabel.Name = "reasonLabel";
-            this.reasonLabel.Size = new System.Drawing.Size(208, 23);
+            this.reasonLabel.Size = new System.Drawing.Size(323, 37);
             this.reasonLabel.TabIndex = 6;
             this.reasonLabel.Text = "Why join this community?";
             // 
@@ -110,7 +110,7 @@ namespace Growmity
             this.experienceLabel.AutoSize = true;
             this.experienceLabel.Location = new System.Drawing.Point(138, 473);
             this.experienceLabel.Name = "experienceLabel";
-            this.experienceLabel.Size = new System.Drawing.Size(222, 23);
+            this.experienceLabel.Size = new System.Drawing.Size(347, 37);
             this.experienceLabel.TabIndex = 8;
             this.experienceLabel.Text = "Relevant experience or skills";
             // 
@@ -151,7 +151,7 @@ namespace Growmity
             // 
             // Form10
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(15F, 37F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
