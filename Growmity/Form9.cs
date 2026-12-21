@@ -7,6 +7,7 @@ namespace Growmity
 {
     public partial class Form9 : Form
     {
+        // Initializes the manager investment form and connects its submit action.
         public Form9()
         {
             InitializeComponent();
@@ -14,6 +15,7 @@ namespace Growmity
             submitInvestmentButton.Click += SubmitInvestmentButton_Click;
         }
 
+        // Loads active communities managed by the signed-in manager into the selector.
         private void Form9_Load(object sender, EventArgs e)
         {
             try
@@ -34,6 +36,7 @@ namespace Growmity
             }
         }
 
+        // Validates the investment, checks wallet funds, then records the investment and updates totals.
         private void SubmitInvestmentButton_Click(object sender, EventArgs e)
         {
             if (communityComboBox.SelectedValue == null)
@@ -91,8 +94,10 @@ namespace Growmity
             }
         }
 
+        // Closes the investment form without submitting it.
         private void BackButton_Click(object sender, EventArgs e) => Close();
 
+        // Reserved designer handler; submission is handled by SubmitInvestmentButton_Click.
         private void submitInvestmentButton_Click_1(object sender, EventArgs e)
         {
 

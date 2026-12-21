@@ -6,18 +6,26 @@ namespace Growmity
 {
     public partial class Form6 : Form
     {
+        // Initializes the community-application form.
         public Form6()
         {
             InitializeComponent();
         }
 
+        // Closes the application form without submitting it.
         private void BackButton_Click(object sender, EventArgs e) => Close();
+        // Reserved designer handler for the community title label.
         private void titleLabel_Click(object sender, EventArgs e) { }
+        // Reserved designer handler for the review note label.
         private void reviewNoteLabel_Click(object sender, EventArgs e) { }
+        // Reserved designer handler for the location label.
         private void locationLabel_Click(object sender, EventArgs e) { }
+        // Reserved designer handler; purpose text is read when the form is submitted.
         private void purposeTextBox_TextChanged(object sender, EventArgs e) { }
+        // Reserved designer handler; location text is read when the form is submitted.
         private void locationTextBox_TextChanged(object sender, EventArgs e) { }
 
+        // Validates the submitted community details and saves a pending admin application.
         private void submitApplicationButton_Click(object sender, EventArgs e)
         {
             string name = communityNameTextBox.Text.Trim();
@@ -42,6 +50,7 @@ namespace Growmity
 
             try
             {
+                // Persist the applicant and all supplied community details for administrator review.
                 string query = @"
                     INSERT INTO CommunityApplications
                     (ApplicantUserId, CommunityName, Category, Location, StartDate, Purpose, Activities, ExpectedMembers, FundingGoal, ContactEmail, Status)
@@ -69,6 +78,7 @@ namespace Growmity
             }
         }
 
+        // Reserved designer handler for the community description label.
         private void descriptionLabel_Click(object sender, EventArgs e)
         {
 

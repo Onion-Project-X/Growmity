@@ -8,6 +8,7 @@ namespace Growmity
 {
     public partial class Form1 : Form
     {
+        // Initializes the sign-in screen, default role, and visual styling.
         public Form1()
         {
             InitializeComponent();
@@ -18,14 +19,21 @@ namespace Growmity
             StyleUI();
         }
 
+        // Reserved load handler; initialization is performed in the constructor.
         private void Form1_Load(object sender, EventArgs e) { }
+        // Reserved designer handler; no extra work is needed when the login ID changes.
         private void textBox1_TextChanged(object sender, EventArgs e) { }
+        // Reserved designer handler for the password label.
         private void label2_Click(object sender, EventArgs e) { }
+        // Reserved designer handler; sign-in uses SignInButton_Click instead.
         private void button1_Click(object sender, EventArgs e) { }
+        // Reserved designer handler; role appearance is refreshed by StyleUI.
         private void radioButton2_CheckedChanged(object sender, EventArgs e) { }
 
+        // Validates credentials, loads the account into the session, and opens the role-specific dashboard.
         private void SignInButton_Click(object sender, EventArgs e)
         {
+            // Collect the selected role and trimmed sign-in values before querying the account.
             string role = radioButton1.Checked ? "User"
                         : radioButton2.Checked ? "Manager"
                         : radioButton3.Checked ? "Admin" : "";
@@ -41,6 +49,7 @@ namespace Growmity
 
             try
             {
+                // Match either the account email or numeric user ID, along with password and role.
                 string query = @"
                     SELECT UserId, FullName, Email, Role, Status
                     FROM Users
@@ -66,16 +75,19 @@ namespace Growmity
                     return;
                 }
 
+                // Keep the authenticated user's identity available to the rest of the application.
                 Session.UserId = Convert.ToInt32(row["UserId"]);
                 Session.FullName = row["FullName"].ToString();
                 Session.Email = row["Email"].ToString();
                 Session.Role = row["Role"].ToString();
 
+                // Select the dashboard that corresponds to the authenticated role.
                 Form next;
                 if (role == "User") next = new Form3();
                 else if (role == "Manager") next = new Form7();
                 else next = new Form13();
 
+                // Keep the sign-in form hidden while the dashboard is open, then restore it after cleanup.
                 this.Hide();
                 try
                 {
@@ -95,6 +107,7 @@ namespace Growmity
             }
         }
 
+        // Opens account registration modally and returns to the sign-in screen afterward.
         private void SignUpButton_Click(object sender, EventArgs e)
         {
             this.Hide();
@@ -103,29 +116,36 @@ namespace Growmity
 
         }
 
+        // Empty designer-generated load event retained for compatibility with the form designer.
         private void Form1_Load_1(object sender, EventArgs e)
         {
 
         }
 
+        // Reserved designer handler; password changes need no additional processing.
         private void textBox2_TextChanged(object sender, EventArgs e)
         {
 
         }
 
+        // Toggles whether the password textbox masks the entered password.
         private void checkBox1_CheckedChanged(object sender, EventArgs e)
         {
             if (checkBox1.Checked) { textBox2.UseSystemPasswordChar = false; }
             else { textBox2.UseSystemPasswordChar = true; }
         }
 
+        // Reserved designer handler; role selector colors are managed by UpdateRoleColors.
         private void radioButton1_CheckedChanged(object sender, EventArgs e)
         {
 
         }
+
+        // Shared palette used by the sign-in screen's controls.
         static readonly Color Maroon = Color.FromArgb(109, 31, 53);
         static readonly Color MaroonHover = Color.FromArgb(140, 40, 68);
 
+        // Applies consistent fonts, colors, button states, and role-selector styling.
         void StyleUI()
         {
             // card (semi-transparent over the illustration)
@@ -169,6 +189,7 @@ namespace Growmity
             StyleButton(button5, false);
         }
 
+        // Highlights the currently selected account role and de-emphasizes the others.
         void UpdateRoleColors()
         {
             foreach (var rb in new[] { radioButton1, radioButton2, radioButton3 })
@@ -178,6 +199,7 @@ namespace Growmity
             }
         }
 
+        // Applies primary or secondary button colors and hover behavior.
         void StyleButton(Button b, bool primary)
         {
             b.FlatStyle = FlatStyle.Flat;

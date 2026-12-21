@@ -9,9 +9,11 @@ namespace Growmity
     {
         private readonly int _requestId;
 
+        // Supports the legacy call shape when no request ID is available.
         public Form11(string applicant, string community, string reviewNotes)
             : this(0, applicant, community, reviewNotes) { }
 
+        // Initializes the approval confirmation with the selected request details.
         public Form11(int requestId, string applicant, string community, string reviewNotes)
         {
             InitializeComponent();
@@ -22,6 +24,7 @@ namespace Growmity
             confirmApprovalButton.Click += ConfirmApprovalButton_Click;
         }
 
+        // Marks the request approved and ensures the applicant is an active community member.
         private void ConfirmApprovalButton_Click(object sender, EventArgs e)
         {
             if (_requestId == 0)
@@ -32,6 +35,7 @@ namespace Growmity
 
             try
             {
+                // Retrieve the request's community and applicant IDs before updating membership.
                 DataTable dt = DbHelper.ExecuteQuery(
                     "SELECT CommunityId, ApplicantUserId FROM JoinRequests WHERE RequestId = @Id",
                     new SqlParameter("@Id", _requestId));
@@ -63,6 +67,7 @@ namespace Growmity
             }
         }
 
+        // Closes the approval confirmation without changing the request.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }

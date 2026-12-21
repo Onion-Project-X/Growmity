@@ -31,6 +31,7 @@
             this.joinCommunityButton = new System.Windows.Forms.Button();
             this.myCommunitiesButton = new System.Windows.Forms.Button();
             this.createCommunityButton = new System.Windows.Forms.Button();
+            this.manageCommunityMoneyButton = new System.Windows.Forms.Button();
             this.walletGroupBox.SuspendLayout();
             this.investmentGroupBox.SuspendLayout();
             this.communityGroupBox.SuspendLayout();
@@ -143,6 +144,7 @@
             // 
             // communityGroupBox
             // 
+            this.communityGroupBox.Controls.Add(this.manageCommunityMoneyButton);
             this.communityGroupBox.Controls.Add(this.communityDescriptionLabel);
             this.communityGroupBox.Controls.Add(this.joinCommunityButton);
             this.communityGroupBox.Controls.Add(this.myCommunitiesButton);
@@ -168,9 +170,9 @@
             // 
             // joinCommunityButton
             // 
-            this.joinCommunityButton.Location = new System.Drawing.Point(40, 120);
+            this.joinCommunityButton.Location = new System.Drawing.Point(30, 120);
             this.joinCommunityButton.Name = "joinCommunityButton";
-            this.joinCommunityButton.Size = new System.Drawing.Size(320, 70);
+            this.joinCommunityButton.Size = new System.Drawing.Size(260, 70);
             this.joinCommunityButton.TabIndex = 0;
             this.joinCommunityButton.Text = "Join Community";
             this.joinCommunityButton.UseVisualStyleBackColor = true;
@@ -179,9 +181,9 @@
             // myCommunitiesButton
             // 
             this.myCommunitiesButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.myCommunitiesButton.Location = new System.Drawing.Point(425, 120);
+            this.myCommunitiesButton.Location = new System.Drawing.Point(315, 120);
             this.myCommunitiesButton.Name = "myCommunitiesButton";
-            this.myCommunitiesButton.Size = new System.Drawing.Size(320, 70);
+            this.myCommunitiesButton.Size = new System.Drawing.Size(260, 70);
             this.myCommunitiesButton.TabIndex = 1;
             this.myCommunitiesButton.Text = "My Communities";
             this.myCommunitiesButton.UseVisualStyleBackColor = true;
@@ -193,13 +195,27 @@
             this.createCommunityButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.createCommunityButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
             this.createCommunityButton.ForeColor = System.Drawing.Color.White;
-            this.createCommunityButton.Location = new System.Drawing.Point(810, 120);
+            this.createCommunityButton.Location = new System.Drawing.Point(600, 120);
             this.createCommunityButton.Name = "createCommunityButton";
-            this.createCommunityButton.Size = new System.Drawing.Size(320, 70);
+            this.createCommunityButton.Size = new System.Drawing.Size(260, 70);
             this.createCommunityButton.TabIndex = 2;
             this.createCommunityButton.Text = "Create Community";
             this.createCommunityButton.UseVisualStyleBackColor = false;
             this.createCommunityButton.Click += new System.EventHandler(this.CreateCommunityButton_Click);
+            // 
+            // manageCommunityMoneyButton
+            // 
+            this.manageCommunityMoneyButton.BackColor = System.Drawing.Color.FromArgb(65, 105, 78);
+            this.manageCommunityMoneyButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.manageCommunityMoneyButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.manageCommunityMoneyButton.ForeColor = System.Drawing.Color.White;
+            this.manageCommunityMoneyButton.Location = new System.Drawing.Point(885, 120);
+            this.manageCommunityMoneyButton.Name = "manageCommunityMoneyButton";
+            this.manageCommunityMoneyButton.Size = new System.Drawing.Size(260, 70);
+            this.manageCommunityMoneyButton.TabIndex = 3;
+            this.manageCommunityMoneyButton.Text = "Add / remove investment";
+            this.manageCommunityMoneyButton.UseVisualStyleBackColor = false;
+            this.manageCommunityMoneyButton.Click += new System.EventHandler(this.ManageCommunityMoneyButton_Click);
             // 
             // Form3
             // 
@@ -244,5 +260,6 @@
         private System.Windows.Forms.Button joinCommunityButton;
         private System.Windows.Forms.Button myCommunitiesButton;
         private System.Windows.Forms.Button createCommunityButton;
+        private System.Windows.Forms.Button manageCommunityMoneyButton;
     }
 }

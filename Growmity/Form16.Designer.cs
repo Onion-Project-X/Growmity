@@ -28,6 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.communityLabel = new System.Windows.Forms.Label();
+            this.communityNameTextBox = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.button1 = new System.Windows.Forms.Button();
@@ -37,14 +39,32 @@
             this.button3 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
+            // communityLabel
+            // 
+            this.communityLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.communityLabel.Location = new System.Drawing.Point(63, 35);
+            this.communityLabel.Name = "communityLabel";
+            this.communityLabel.Size = new System.Drawing.Size(459, 50);
+            this.communityLabel.TabIndex = 7;
+            this.communityLabel.Text = "Selected community";
+            this.communityLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // communityNameTextBox
+            // 
+            this.communityNameTextBox.Location = new System.Drawing.Point(626, 43);
+            this.communityNameTextBox.Name = "communityNameTextBox";
+            this.communityNameTextBox.ReadOnly = true;
+            this.communityNameTextBox.Size = new System.Drawing.Size(404, 31);
+            this.communityNameTextBox.TabIndex = 8;
+            // 
             // label1
             // 
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(63, 110);
+            this.label1.Location = new System.Drawing.Point(63, 128);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(459, 66);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Add Investment Amount";
+            this.label1.Text = "Add investment from wallet";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // textBox1
@@ -71,7 +91,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(514, 66);
             this.label2.TabIndex = 3;
-            this.label2.Text = "Remove Investment Amount";
+            this.label2.Text = "Return principal to wallet";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // textBox2
@@ -100,6 +120,7 @@
             this.button3.TabIndex = 6;
             this.button3.Text = "Back";
             this.button3.UseVisualStyleBackColor = true;
+            this.button3.Click += new System.EventHandler(this.BackButton_Click);
             // 
             // Form16
             // 
@@ -107,6 +128,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
+            this.Controls.Add(this.communityNameTextBox);
+            this.Controls.Add(this.communityLabel);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.textBox2);
@@ -123,6 +146,8 @@
 
         #endregion
 
+        private System.Windows.Forms.Label communityLabel;
+        private System.Windows.Forms.TextBox communityNameTextBox;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Button button1;

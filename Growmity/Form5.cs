@@ -7,6 +7,7 @@ namespace Growmity
 {
     public partial class Form5 : Form
     {
+        // Initializes the community discovery screen and wires up its actions.
         public Form5()
         {
             InitializeComponent();
@@ -14,8 +15,10 @@ namespace Growmity
             joinCommunityButton.Click += JoinCommunityButton_Click;
         }
 
+        // Loads community choices as soon as the screen opens.
         private void Form5_Load(object sender, EventArgs e) => LoadCommunities();
 
+        // Shows active communities and whether the signed-in user joined or has a pending request.
         private void LoadCommunities()
         {
             try
@@ -51,6 +54,7 @@ namespace Growmity
             }
         }
 
+        // Submits a join request only when an open community is selected.
         private void JoinCommunityButton_Click(object sender, EventArgs e)
         {
             if (communitiesDataGridView.SelectedRows.Count == 0)
@@ -88,6 +92,7 @@ namespace Growmity
             }
         }
 
+        // Closes community discovery and returns to the previous screen.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }

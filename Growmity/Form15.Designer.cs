@@ -18,11 +18,13 @@ namespace Growmity
             this.titleLabel = new System.Windows.Forms.Label();
             this.descriptionLabel = new System.Windows.Forms.Label();
             this.membershipsGrid = new System.Windows.Forms.DataGridView();
+            this.communityIdColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.communityColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.roleColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.joinedDateColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.statusColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.backButton = new System.Windows.Forms.Button();
+            this.addInvestmentButton = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.membershipsGrid)).BeginInit();
             this.SuspendLayout();
             // 
@@ -53,6 +55,7 @@ namespace Growmity
             this.membershipsGrid.BackgroundColor = System.Drawing.SystemColors.MenuBar;
             this.membershipsGrid.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.membershipsGrid.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.communityIdColumn,
             this.communityColumn,
             this.roleColumn,
             this.joinedDateColumn,
@@ -66,6 +69,12 @@ namespace Growmity
             this.membershipsGrid.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.membershipsGrid.Size = new System.Drawing.Size(1108, 470);
             this.membershipsGrid.TabIndex = 2;
+            // 
+            // communityIdColumn
+            // 
+            this.communityIdColumn.HeaderText = "CommunityId";
+            this.communityIdColumn.Name = "communityIdColumn";
+            this.communityIdColumn.Visible = false;
             // 
             // communityColumn
             // 
@@ -108,12 +117,27 @@ namespace Growmity
             this.backButton.UseVisualStyleBackColor = false;
             this.backButton.Click += new System.EventHandler(this.BackButton_Click);
             // 
+            // addInvestmentButton
+            // 
+            this.addInvestmentButton.BackColor = System.Drawing.Color.FromArgb(23, 59, 103);
+            this.addInvestmentButton.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.addInvestmentButton.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.addInvestmentButton.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.addInvestmentButton.Location = new System.Drawing.Point(900, 118);
+            this.addInvestmentButton.Name = "addInvestmentButton";
+            this.addInvestmentButton.Size = new System.Drawing.Size(275, 42);
+            this.addInvestmentButton.TabIndex = 4;
+            this.addInvestmentButton.Text = "Add / remove investment";
+            this.addInvestmentButton.UseVisualStyleBackColor = false;
+            this.addInvestmentButton.Click += new System.EventHandler(this.AddInvestmentButton_Click);
+            // 
             // Form15
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(190)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1280, 769);
+            this.Controls.Add(this.addInvestmentButton);
             this.Controls.Add(this.backButton);
             this.Controls.Add(this.membershipsGrid);
             this.Controls.Add(this.descriptionLabel);
@@ -131,10 +155,12 @@ namespace Growmity
         private System.Windows.Forms.Label titleLabel;
         private System.Windows.Forms.Label descriptionLabel;
         private System.Windows.Forms.DataGridView membershipsGrid;
+        private System.Windows.Forms.DataGridViewTextBoxColumn communityIdColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn communityColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn roleColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn joinedDateColumn;
         private System.Windows.Forms.DataGridViewTextBoxColumn statusColumn;
         private System.Windows.Forms.Button backButton;
+        private System.Windows.Forms.Button addInvestmentButton;
     }
 }

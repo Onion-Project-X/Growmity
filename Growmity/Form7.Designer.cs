@@ -136,7 +136,7 @@ namespace Growmity
             this.investButton.Name = "investButton";
             this.investButton.Size = new System.Drawing.Size(400, 100);
             this.investButton.TabIndex = 4;
-            this.investButton.Text = "Invest In A Managed Community";
+            this.investButton.Text = "Add / remove investment";
             this.investButton.UseVisualStyleBackColor = false;
             this.investButton.Click += new System.EventHandler(this.InvestInManagedCommunityButton_Click);
             // 

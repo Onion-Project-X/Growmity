@@ -7,6 +7,7 @@ namespace Growmity
 {
     public partial class Form13 : Form
     {
+        // Initializes the administrator dashboard and wires up management actions.
         public Form13()
         {
             InitializeComponent();
@@ -19,8 +20,10 @@ namespace Growmity
             reviewInvestmentButton.Click += ReviewInvestmentButton_Click;
         }
 
+        // Loads current database data for all administrator dashboard tabs.
         private void Form13_Load(object sender, EventArgs e) => RefreshAllTabs();
 
+        // Refreshes communities, applications, accounts, and investment grids together.
         private void RefreshAllTabs()
         {
             LoadCommunitiesTab();
@@ -29,6 +32,7 @@ namespace Growmity
             LoadInvestmentsTab();
         }
 
+        // Loads communities with manager, category, member count, and status details.
         private void LoadCommunitiesTab()
         {
             string query = @"
@@ -49,6 +53,7 @@ namespace Growmity
             }
         }
 
+        // Loads community applications and retains their full records for review actions.
         private void LoadApplicationsTab()
         {
             string query = @"
@@ -69,6 +74,7 @@ namespace Growmity
             }
         }
 
+        // Loads all user accounts and their role and account status.
         private void LoadMembersTab()
         {
             DataTable dt = DbHelper.ExecuteQuery("SELECT UserId, FullName, Email, Role, Status FROM Users");
@@ -80,6 +86,7 @@ namespace Growmity
             }
         }
 
+        // Loads investment records with community, manager, amount, profit, and status.
         private void LoadInvestmentsTab()
         {
             string query = @"
@@ -103,6 +110,7 @@ namespace Growmity
             }
         }
 
+        // Toggles the selected community between active and inactive states.
         private void editCommunityButton_Click(object sender, EventArgs e)
         {
             if (communitiesGrid.SelectedRows.Count == 0) return;
@@ -115,6 +123,7 @@ namespace Growmity
             RefreshAllTabs();
         }
 
+        // Confirms and deletes the selected community, then refreshes administrator data.
         private void DeleteCommunityButton_Click(object sender, EventArgs e)
         {
             if (communitiesGrid.SelectedRows.Count == 0) return;
@@ -125,6 +134,7 @@ namespace Growmity
             RefreshAllTabs();
         }
 
+        // Displays the selected community application's details for administrator review.
         private void ReviewApplicationButton_Click(object sender, EventArgs e)
         {
             if (applicationsGrid.SelectedRows.Count == 0) return;
@@ -134,6 +144,7 @@ namespace Growmity
                 "Application Details", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
+        // Creates an approved community, assigns its applicant as manager, and updates application status.
         private void ApproveApplicationButton_Click(object sender, EventArgs e)
         {
             if (applicationsGrid.SelectedRows.Count == 0) return;
@@ -185,6 +196,7 @@ namespace Growmity
             RefreshAllTabs();
         }
 
+        // Marks the selected community application rejected and refreshes the grids.
         private void RejectApplicationButton_Click(object sender, EventArgs e)
         {
             if (applicationsGrid.SelectedRows.Count == 0) return;
@@ -197,6 +209,7 @@ namespace Growmity
             RefreshAllTabs();
         }
 
+        // Toggles the selected account between active and suspended states.
         private void ManageMemberButton_Click(object sender, EventArgs e)
         {
             if (membersGrid.SelectedRows.Count == 0) return;
@@ -209,6 +222,7 @@ namespace Growmity
             RefreshAllTabs();
         }
 
+        // Marks the selected investment as reviewed and reloads the administrator data.
         private void ReviewInvestmentButton_Click(object sender, EventArgs e)
         {
             if (investmentsGrid.SelectedRows.Count == 0) return;
@@ -221,9 +235,13 @@ namespace Growmity
             RefreshAllTabs();
         }
 
+        // Closes the administrator dashboard and returns to the previous form.
         private void BackButton_Click(object sender, EventArgs e) => Close();
+
+        // Logs out by closing the administrator dashboard.
         private void LogOutButton_Click(object sender, EventArgs e) => Close();
 
+        // Reserved designer handler; grid actions are handled by the dashboard buttons.
         private void investmentsGrid_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 

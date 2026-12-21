@@ -9,12 +9,14 @@ namespace Growmity
     {
         private int _currentRequestId = 0;
 
+        // Initializes the request-review screen and loads the first pending request.
         public Form8()
         {
             InitializeComponent();
             Load += Form8_Load;
         }
 
+        // Initializes the screen with request summary values supplied by the caller.
         public Form8(string applicant, string community, string requestDate)
             : this()
         {
@@ -23,11 +25,13 @@ namespace Growmity
             requestDateValueLabel.Text = requestDate;
         }
 
+        // Starts the pending-request review queue when the form is shown.
         private void Form8_Load(object sender, EventArgs e)
         {
             LoadNextPendingRequest();
         }
 
+        // Loads the earliest pending request for a community managed by the current manager.
         private void LoadNextPendingRequest()
         {
             try
@@ -72,6 +76,7 @@ namespace Growmity
             }
         }
 
+        // Opens the approval confirmation form for the currently displayed request.
         private void ApproveButton_Click(object sender, EventArgs e)
         {
             if (_currentRequestId == 0) return;
@@ -83,6 +88,7 @@ namespace Growmity
             LoadNextPendingRequest();
         }
 
+        // Opens the decline confirmation form for the currently displayed request.
         private void DeclineButton_Click(object sender, EventArgs e)
         {
             if (_currentRequestId == 0) return;
@@ -94,6 +100,7 @@ namespace Growmity
             LoadNextPendingRequest();
         }
 
+        // Closes request review and returns to the manager dashboard.
         private void BackButton_Click(object sender, EventArgs e) => Close();
     }
 }
